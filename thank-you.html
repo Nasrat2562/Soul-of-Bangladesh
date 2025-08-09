@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ধন্যবাদ - বাংলাদেশের সংস্কৃতি</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: #f8f5f2;
+        }
+        
+        .thank-you-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://source.unsplash.com/random/1600x900/?bangladesh,village');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+        }
+        
+        .home-btn {
+            transition: all 0.3s ease;
+        }
+        
+        .home-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <!-- ধন্যবাদ সেকশন -->
+    <section class="thank-you-section flex items-center justify-center text-white">
+        <div class="text-center px-4 max-w-2xl mx-auto">
+            <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-8 md:p-12 shadow-2xl animate__animated animate__fadeIn">
+                <i class="fas fa-check-circle text-6xl text-green-400 mb-6 animate__animated animate__bounceIn"></i>
+                <h1 class="text-4xl md:text-5xl font-bold mb-6 animate__animated animate__fadeInDown">আপনার বার্তা পৌঁছেছে!</h1>
+                <p class="text-xl md:text-2xl mb-8 animate__animated animate__fadeIn animate__delay-1s">
+                    বাংলাদেশের সংস্কৃতি সম্পর্কে আগ্রহ দেখানোর জন্য আপনাকে ধন্যবাদ। আমরা শীঘ্রই আপনার সাথে যোগাযোগ করব।
+                </p>
+                <div class="animate__animated animate__fadeInUp animate__delay-2s">
+                    <p class="mb-6 text-lg">
+                        এদিকে, আপনি আমাদের সংস্কৃতি সম্পর্কে আরও জানতে পারেন:
+                    </p>
+                    <div class="flex flex-wrap justify-center gap-4 mb-8">
+                        <a href="#festivals" class="bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-full transition">উৎসব</a>
+                        <a href="#cuisine" class="bg-yellow-600 hover:bg-yellow-700 text-white px-6 py-2 rounded-full transition">খাবার</a>
+                        <a href="#arts" class="bg-red-600 hover:bg-red-700 text-white px-6 py-2 rounded-full transition">শিল্প</a>
+                    </div>
+                    <a href="mainPage.html" class="home-btn inline-block bg-white text-green-800 font-bold py-3 px-8 rounded-full text-lg transition duration-300 transform hover:scale-105">
+                        <i class="fas fa-home mr-2"></i> হোমপেজে ফিরে যান
+                    </a>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-green-200 animate__animated animate__fadeIn animate__delay-3s">
+                <p class="flex items-center justify-center">
+                    <i class="fas fa-envelope mr-2"></i> nasratj35@gmail.com
+                </p>
+                <p class="mt-2">আমাদের সাথে যোগাযোগ করতে</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
