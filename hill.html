@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="hill.css">
+    <style>
+        /* New styles for review popup - added without affecting existing styles */
+        .review-popup {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .popup-content {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 600px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+        
+        .close-popup {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 24px;
+            cursor: pointer;
+            color: white;
+        }
+        
+        .view-reviews-btn {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        
+        /* These styles won't affect existing elements */
+        .review-item {
+            background: #f5f5f5;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+        .review-item h5 {
+            margin: 0 0 5px 0;
+        }
+        
+        .review-item .rating {
+            color: #ffc107;
+        }
+    </style>
+</head>
+<body>
+      <header class="banner">
+        <div class="banner-overlay"></div>
+     <div class="banner-content">
+     <h1>বাংলাদেশের পাহাড়</h1>
+     <p>পাহাড়ের সংস্কৃতি, জীবনধারা ও প্রাকৃতিক সৌন্দর্যের এক অপূর্ব চিত্র</p>
+     </div>
+    </header>
+
+    <section class="section culture">
+        <div class="text">
+            <h2>পাহাড়ি জাতিসমূহের সংস্কৃতি</h2>
+            <p>চাকমা, মারমা, ত্রিপুরা, তঞ্চঙ্গ্যা, ম্রো সহ বহু পাহাড়ি জাতিগোষ্ঠী বাংলাদেশের পার্বত্য চট্টগ্রামে বসবাস করে। তাদের সংস্কৃতি, পোশাক, উৎসব, সংগীত এবং জীবনধারা একে অপরের থেকে ভিন্ন ও রঙিন।</p>
+        </div>
+        <div class="image">
+            <img src="hilculture.jpg" alt="পাহাড়ি সংস্কৃতি">
+        </div>
+    </section>
+
+    <section class="section dress">
+        <div class="image">
+            <img src="hilclothing.jpg" alt="পাহাড়ি পোশাক">
+        </div>
+        <div class="text">
+            <h2>পাহাড়ি পোশাক</h2>
+            <p>হস্তবুননের মাধ্যমে তৈরি করা রঙিন পোশাক যেমন পিনন, খাদি ও রাঙামাটি শাড়ি খুব জনপ্রিয়। এদের ডিজাইন ও রঙে দেখা যায় তাদের জীবনদর্শনের প্রতিফলন।</p>
+        </div>
+    </section>
+
+    <section class="section food">
+        <div class="text">
+            <h2>ঐতিহ্যবাহী খাবার</h2>
+            <p>বাঁশকোরি, পচা মাছ, ঝাল মাংস, পাহাড়ি ভর্তা ও চাল ভাজা খাবার পাহাড়ি অঞ্চলের মানুষের নিত্যদিনের খাদ্য। এগুলো খুবই স্বাস্থ্যকর এবং ভিন্ন স্বাদের।</p>
+        </div>
+        <div class="image">
+            <img src="hillfood.jpg" alt="পাহাড়ি খাবার">
+        </div>
+    </section>
+
+    <section class="section festival">
+        <div class="image">
+            <img src="hilltradition.jpg" alt="পাহাড়ি উৎসব">
+        </div>
+        <div class="text">
+            <h2>উৎসব ও অনুষ্ঠান</h2>
+            <p>বৈসু, সাংগ্রাই, বিঝু, বিষু, ফালগুন উৎসব সহ নানাবিধ অনুষ্ঠান খুব ঘটা করে পালন করা হয়। এসব উৎসবে লোকসংগীত, নৃত্য এবং রঙ ছড়িয়ে পড়ে সবখানে।</p>
+        </div>
+    </section>
+
+    <section class="section nature">
+        <div class="text">
+            <h2>প্রাকৃতিক সৌন্দর্য</h2>
+            <p>বান্দরবান, রাঙামাটি, খাগড়াছড়ির পাহাড়, ঝর্ণা, লেক, বনভূমি মানুষের দৃষ্টি কেড়ে নেয়। পাহাড়ি এলাকায় সূর্যোদয় ও সূর্যাস্ত এক অভাবনীয় অভিজ্ঞতা।</p>
+        </div>
+        <div class="image">
+            <img src="hillnature.jpg" alt="প্রাকৃতিক সৌন্দর্য">
+        </div>
+    </section>
+    
+    <section class="section tribes">
+        <h2>পাহাড়ি আদিবাসী সম্প্রদায়</h2>
+        <div class="tribe-grid">
+            <div class="tribe-card">
+                <img src="https://assets.roar.media/assets/ZJyKtW2FzhwU8QyB_9943ef37d4dddbc1df47d0e4f9c85f33-2.gif" alt="চাকমা সম্প্রদায়">
+                <h3>চাকমা</h3>
+                <p>বৌদ্ধধর্মাবলম্বী এই সম্প্রদায় তাদের সমৃদ্ধ বুনন শিল্পের জন্য বিখ্যাত।</p>
+            </div>
+            <div class="tribe-card">
+                <img src="https://cdn.jagonews24.com/media/PhotoGalleryNew/BG/2019November/sangrai-utsab-1-20220413165020.jpg" alt="মারমা সম্প্রদায়">
+                <h3>মারমা</h3>
+                <p>সাংগ্রাই উৎসবের জন্য পরিচিত এই সম্প্রদায়ের লোকসংগীত অনন্য।</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="section crafts">
+        <div class="text">
+            <h2>ঐতিহ্যবাহী হস্তশিল্প</h2>
+            <p>বাঁশ ও বেতের তৈরি সামগ্রী, কাঠের খোদাই, রঙিন বুনন শিল্প পাহাড়ি সম্প্রদায়ের অর্থনীতির মূল চালিকাশক্তি।</p>
+        </div>
+        <div class="craft-gallery">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHzGQ9oUnf7q1M02TQHeZiG7WwPuipct8EzMA-NyyJOrJcqIL_jGkESWgZQ1d23-LsU5fUWFcgnMy84p4RHQdpVeAj13Tvc3D4CO8hQfl9TmiNHWBX-JNch7TsQTZ9bosXNjQPSUO5pmoEDypHZFpGJAy9JKKqTkboYdJR47-uq8uxVjcyHF-omGpT0A/w515-h252/WhatsApp%20Image%202022-07-08%20at%208.21.42%20PM.jpeg" alt="বাঁশের শিল্প">
+            <img src="https://i.ucanews.com/ucanews/uploads/2018/07/1530519172.JPG" alt="বুনন শিল্প">
+            <img src="https://i.ytimg.com/vi/p_aoZQgGwto/maxresdefault.jpg" alt="কাঠের খোদাই">
+        </div>
+    </section>
+    
+    <section class="section ethnic-areas">
+      <h2>বাংলাদেশের পার্বত্য এলাকার নৃগোষ্ঠী ও মানচিত্র</h2>
+    
+      <!-- রাঙামাটি -->
+      <div class="district-card">
+        <h3>রাঙামাটি</h3>
+        <p>
+          চাকমা, মারমা, তঞ্চঙ্গ্যা, পাংখো, খিয়াং ইত্যাদি
+        </p>
+        <img src="https://app.agilitywriter.ai/img/2023/11/06/Top-Attractions-and-Activities-136530794.jpg" alt="রাঙামাটির মানচিত্র" class="map-image">
+        <a href="https://www.google.com/maps/place/Rangamati" target="_blank" class="map-button">Google মানচিত্রে দেখুন</a>
+        
+    
+      <!-- বান্দরবান -->
+      <div class="district-card">
+        <h3>বান্দরবান</h3>
+        <p>
+          প্রধান নৃগোষ্ঠী: মুরং, বম, খুমি, লুসাই, ত্রিপুরা, মারমা
+        </p>
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwnLuoTaS11W18PwYLVVEOH5F-leyUNXrkdJtxKhJVG7szTVtl016F8fsVKI9VApi9Zr7EjvQF2XTULB0MlMOGhkBfaPBouEmuWlH-TYe7sd74hVTDZAKW8UINJA6jQk1MgWRUDi5O3lkmes9Xwwy7dJXLNv6kFrM2Ua6pXHol5ywE5f529TSq3a8U/s4654/Bandarban%20rs%20roni%20map-n%20bags.jpg" alt="বান্দরবানের মানচিত্র" class="map-image">
+        <a href="https://www.google.com/maps/place/Bandarban" target="_blank" class="map-button">Google মানচিত্রে দেখুন</a>
+        
+      <!-- খাগড়াছড়ি -->
+      <div class="district-card">
+        <h3>খাগড়াছড়ি</h3>
+        <p>
+          প্রধান নৃগোষ্ঠী: ত্রিপুরা, চাকমা, মারমা, হাজং
+        </p>
+        <img src="http://3.bp.blogspot.com/-Ti3QU-49nQo/UNWX35YInuI/AAAAAAAAAaI/4V1XsHkGDzo/s1600/Khagrachari-2.jpg" alt="খাগড়াছড়ির মানচিত্র" class="map-image">
+        <a href="https://www.google.com/maps/place/Khagrachari" target="_blank" class="map-button">Google মানচিত্রে দেখুন</a>
+        
+
+<section class="section travel-notes">
+    <div class="notes-cta">
+        <h2>আপনার ভ্রমণ অভিজ্ঞতা লিখুন</h2>
+        <p>পাহাড়ি অঞ্চলে আপনার ভ্রমণ অভিজ্ঞতা শেয়ার করুন এবং অন্যদের সাথে গাইড করুন</p>
+        <a href="note.php" class="notes-button">নোট লিখুন</a>
+    </div>
+</section>
+      </div>
+    </section>
+    
+    <section class="section music">
+        <div class="text">
+            <h2>ঐতিহ্যবাহী নৃত্য ও সংগীত</h2>
+            <p>বিজু নৃত্য, ঝুম নৃত্য এবং বাঁশের বাঁশি ও খামাক বাদ্যের মূর্ছনা পাহাড়ি সংস্কৃতির অবিচ্ছেদ্য অংশ।</p>
+        </div>
+    
+        <div class="video-gallery">
+            <!-- Video 1 -->
+            <div class="video-item">
+                <div class="video-title">
+                    <h3>বিজু নৃত্য</h3>
+                    <p>চাকমা সম্প্রদায়ের ঐতিহ্যবাহী নৃত্য</p>
+                </div>
+                <div class="video-player">
+                    <iframe 
+                        src="https://www.youtube.com/embed/hD_mzKdrHiw" 
+                        title="বিজু নৃত্য" 
+                        frameborder="0" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+    
+            <!-- Video 2 -->
+            <div class="video-item">
+                <div class="video-title">
+                    <h3>ঝুম নৃত্য</h3>
+                    <p>ত্রিপুরা সম্প্রদায়ের ফসল তোলার নৃত্য</p>
+                </div>
+                <div class="video-player">
+                    <iframe 
+                        src="https://www.youtube.com/embed/TsrmB8XLrME" 
+                        title="ঝুম নৃত্য" 
+                        frameborder="0" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+    
+            <div class="video-item">
+                <div class="video-title">
+                    <h3>বাঁশের বাঁশি</h3>
+                    <p>চাকমা, মারমা ও ত্রিপুরা জনগোষ্ঠীর শিল্পীরা এই বাঁশি ব্যবহার করে</p>
+                </div>
+                <div class="video-player">
+                    <iframe 
+                        src="https://www.youtube.com/embed/CNU1AP-nHOY" 
+                        title="মারমা বাঁশির সুর" 
+                        frameborder="0" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+    
+            <!-- Video 4 -->
+            <div class="video-item">
+                <div class="video-title">
+                    <h3>খামাক বাদ্যের</h3>
+                    <p>ত্রিপুরা ও অন্যান্য পাহাড়ি সম্প্রদায়ের এই আনকোরা বাদ্যযন্ত্রটি উৎসবের নৃত্যে প্রাণের স্পন্দন আনে</p>
+                </div>
+                <div class="video-player">
+                    <iframe 
+                        src="https://www.youtube.com/embed/TGUsxH7HGZQ" 
+                        title="ঝুম নৃত্য" 
+                        frameborder="0" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="section conservation">
+        <div class="stats">
+            <div class="stat-item">
+                <span class="number">১৫+</span>
+                <span class="label">সংরক্ষিত বনাঞ্চল</span>
+            </div>
+            <div class="stat-item">
+                <span class="number">১০০+</span>
+                <span class="label">সাংস্কৃতিক ঐতিহ্য</span>
+            </div>
+        </div>
+    </section>
+    
+        <!-- ফুটার -->
+<footer style="background-color: #f8f9fa; padding: 20px; text-align: center; border-top: 1px solid #e9ecef; font-family: Arial, sans-serif;">
+    <div style="margin-bottom: 10px;">
+        <span style="font-weight: bold; color: #333;">Connect with me:</span>
+    </div>
+    <div style="display: flex; justify-content: center; gap: 15px;">
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/profile.php?id=100091793178239&sk=about" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" alt="Facebook" style="width: 30px; height: 30px;">
+        </a>
+        
+        <!-- WhatsApp -->
+        <a href="https://wa.me/01963883265" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/220/220236.png" alt="WhatsApp" style="width: 30px; height: 30px;">
+        </a>
+        
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/nasratj35" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" style="width: 30px; height: 30px;">
+        </a>
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/nasrat-jahan-b23b81277" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" style="width: 30px; height: 30px;">
+        </a>
+    </div>
+    <div style="margin-top: 15px; color: #6c757d; font-size: 12px;">
+        &copy; Nasrat Jahan. All rights reserved.
+    </div>
+</footer>
+    <!-- Only adding the popup HTML at the very bottom before scripts -->
+    <div class="review-popup" id="reviewPopup">
+        <span class="close-popup">&times;</span>
+        <div class="popup-content">
+            <h2 id="popup-location-title"></h2>
+            <div id="popup-reviews-content"></div>
+        </div>
+    </div>
+
+ <script>
+        // Sample reviews data (in real app, this would come from backend)
+        const sampleReviews = {
+            'রাঙামাটি': [
+                { name: 'রাহুল', rating: 5, review: 'অসাধারণ জায়গা, সবাইকে একবার যাওয়া উচিত', date: '২০২৩-১১-১৫' },
+                { name: 'সুমনা', rating: 4, review: 'ভালো লাগলো, তবে কিছু জায়গায় পরিষ্কার-পরিচ্ছন্নতার অভাব', date: '২০২৩-১০-২৮' }
+            ],
+            'বান্দরবান': [
+                { name: 'আরাফাত', rating: 5, review: 'জীবনের সেরা অভিজ্ঞতা ছিল বান্দরবানে', date: '২০২৩-১১-০৫' }
+            ],
+            'খাগড়াছড়ি': [],
+            'কেওক্রাডং': [
+                { name: 'জুবায়ের', rating: 5, review: 'কেওক্রাডং এর সূর্যোদয় অবিস্মরণীয়', date: '২০২৩-০৯-২০' },
+                { name: 'ফারহানা', rating: 4, review: 'ট্রেকিং এর জন্য উত্তম স্থান, তবে গাইড নেওয়া উচিত', date: '২০২৩-০৮-১২' }
+            ],
+            'নীলগিরি': [
+                { name: 'তানভীর', rating: 5, review: 'মেঘের মধ্যে থাকার অনুভূতি অসাধারণ', date: '২০২৩-১০-০১' }
+            ]
+        };
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add "See Reviews" buttons to all review sections
+            const reviewSections = document.querySelectorAll('.review-section');
+            reviewSections.forEach(section => {
+                const form = section.querySelector('.review-form');
+                const location = form.getAttribute('data-location');
+                
+                // Create and add the "See Reviews" button
+                const viewBtn = document.createElement('button');
+                viewBtn.className = 'view-reviews-btn';
+                viewBtn.textContent = 'রিভিউ দেখুন';
+                viewBtn.setAttribute('data-location', location);
+                form.parentNode.insertBefore(viewBtn, form.nextSibling);
+                
+                // Hide the reviews container since we're using popup only
+                const reviewsContainer = section.querySelector('.reviews-container');
+                if (reviewsContainer) {
+                    reviewsContainer.style.display = 'none';
+                }
+            });
+            
+            // Handle form submissions (existing functionality)
+            const forms = document.querySelectorAll('.review-form');
+            forms.forEach(form => {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const location = this.getAttribute('data-location');
+                    const name = this.querySelector('input[name="name"]').value;
+                    const rating = this.querySelector('select[name="rating"]').value;
+                    const review = this.querySelector('textarea[name="review"]').value;
+                    const date = new Date().toLocaleDateString('bn-BD');
+                    
+                    // In real app, send this data to backend
+                    console.log('Submitting review for:', location);
+                    
+                    // Add to sample reviews (temporary)
+                    if (!sampleReviews[location]) {
+                        sampleReviews[location] = [];
+                    }
+                    sampleReviews[location].unshift({ name, rating, review, date });
+                    
+                    // Reset form
+                    this.reset();
+                    alert('আপনার রিভিউ জমা হয়েছে! ধন্যবাদ!');
+                });
+            });
+            
+            // Handle "See Reviews" button clicks
+            document.addEventListener('click', function(e) {
+                if (e.target.classList.contains('view-reviews-btn')) {
+                    const location = e.target.getAttribute('data-location');
+                    showReviewsPopup(location);
+                }
+            });
+            
+            // Show reviews popup function
+            function showReviewsPopup(location) {
+                const popup = document.getElementById('reviewPopup');
+                const title = document.getElementById('popup-location-title');
+                const content = document.getElementById('popup-reviews-content');
+                
+                title.textContent = `${location} - ব্যবহারকারী রিভিউ`;
+                
+                const reviews = sampleReviews[location] || [];
+                
+                if (reviews.length === 0) {
+                    content.innerHTML = '<p>এই স্থানের জন্য এখনো কোন রিভিউ নেই। প্রথম রিভিউ দিন!</p>';
+                } else {
+                    content.innerHTML = '';
+                    reviews.forEach(review => {
+                        const reviewElement = document.createElement('div');
+                        reviewElement.className = 'review-item';
+                        reviewElement.innerHTML = `
+                            <div class="review-rating">${'★'.repeat(review.rating)}</div>
+                            <div class="review-author">${review.name}</div>
+                            <p>${review.review}</p>
+                            <div class="review-date">${review.date}</div>
+                        `;
+                        content.appendChild(reviewElement);
+                    });
+                }
+                
+                popup.style.display = 'flex';
+            }
+            
+            // Close popup
+            document.querySelector('.close-popup').addEventListener('click', function() {
+                document.getElementById('reviewPopup').style.display = 'none';
+            });
+            
+            // Close popup when clicking outside
+            window.addEventListener('click', function(event) {
+                if (event.target === document.getElementById('reviewPopup')) {
+                    document.getElementById('reviewPopup').style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

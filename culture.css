@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Hind Siliguri', sans-serif;
+    background-color: #f8f5f2;
+    scroll-behavior: smooth;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://source.unsplash.com/random/1600x900/?bangladesh,landscape');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.culture-card {
+    transition: all 0.3s ease;
+    transform: translateY(0);
+}
+
+.culture-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.festival-item {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.5s ease;
+}
+
+.festival-item-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.food-card {
+    perspective: 1000px;
+}
+
+.food-inner {
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+}
+
+.food-card:hover .food-inner {
+    transform: rotateY(180deg);
+}
+
+.food-front, .food-back {
+    backface-visibility: hidden;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+}
+
+.food-back {
+    transform: rotateY(180deg);
+}
+
+.map-container {
+    transition: all 0.5s ease;
+}
+
+.map-container:hover {
+    transform: scale(1.03);
+}
+
+.artisan-card {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+    transition: clip-path 0.5s ease;
+}
+
+.artisan-card:hover {
+    clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%);
+}
+
+.nav-link {
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -2px;
+    left: 0;
+    background-color: #2F855A;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.fade-in {
+    animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.wave {
+    animation: wave 3s linear infinite;
+}
+
+@keyframes wave {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(5deg); }
+    75% { transform: rotate(-5deg); }
+}
+
+/* Mobile menu animation */
+#mobile-menu {
+    transition: all 0.3s ease;
+    max-height: 0;
+    overflow: hidden;
+}
+
+#mobile-menu.mobile-menu-open {
+    max-height: 500px;
+}
+
+/* Form success message */
+.form-success {
+    display: none;
+    animation: fadeIn 0.5s ease-in;
+}
+
+#home{
+     background: url('https://www.abac-bd.com/wp-content/uploads/DANCING-2.jpg') no-repeat center center/cover
+}
+/* Google Translate Widget Styles */
+.goog-te-banner-frame.skiptranslate {
+    display: none !important;
+}
+body {
+    top: 0px !important;
+}
+.goog-te-menu-value span {
+    color: #4a5568 !important;
+}
+.goog-te-menu-value {
+    border: none !important;
+}
+
+/* Advertisement Styles */
+.ad-container {
+    transition: transform 0.3s ease;
+}
+.ad-container:hover {
+    transform: scale(1.02);
+}
+
+/* Form Submission Loading State */
+.form-loading {
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+/* Ensure the navbar stays fixed at the top */
+nav {
+    top: 0 !important;
+}
+
+/* Fix for body positioning when translate is active */
+body {
+    top: 0 !important;
+    position: static !important;
+}
+
+/* Google Translate Widget Styles */
+#google_translate_element, #google_translate_element_mobile {
+    display: inline-block;
+}
+
+/* Google Translate Widget Styles */
+.goog-te-gadget {
+    font-size: 0 !important;
+    color: transparent !important;
+}
+
+.goog-te-combo {
+    padding: 6px 12px;
+    border-radius: 4px;
+    border: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-size: 14px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.goog-te-menu-value {
+    display: none !important;
+}
+
+.goog-te-banner-frame.skiptranslate {
+    display: none !important;
+}
+
+body {
+    top: 0px !important;
+}
+
+/* Language Dropdown Styles */
+.nav-link {
+    transition: all 0.3s ease;
+}
+
+.group:hover .group-hover\:block {
+    display: block;
+}
+/* culture.css */
+.goog-te-banner-frame.skiptranslate { display: none !important; }
+body { top: 0px !important; }
+.goog-logo-link, .goog-te-gadget span { display: none !important; }
+#google_translate_element select {
+  background-color: #4CAF50;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: none;
+}

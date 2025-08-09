@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বাংলাদেশের সেতুসমূহ | Bridges of Bangladesh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Google Translate Script -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement(
+                {
+                    pageLanguage: 'bn',
+                    includedLanguages: '', // Empty means all languages
+                    layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                    autoDisplay: false,
+                    multilanguagePage: true
+                },
+                'google_translate_element'
+            );
+            
+            // Change the default "Select Language" text
+            if(window.google && google.translate) {
+                google.translate.TranslateElement.InlineLayout.TABBED;
+            }
+        }
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    
+    <style>
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: #f0fdf4;
+            top: 0 !important;
+        }
+        /* Hide Google's top banner */
+        .goog-te-banner-frame {
+            display: none !important;
+        }
+        /* Style the language selector */
+        .goog-te-menu-value {
+            display: flex !important;
+            align-items: center !important;
+            gap: 8px !important;
+            color: #333 !important;
+            border: 1px solid #ddd !important;
+            border-radius: 8px !important;
+            padding: 8px 12px !important;
+            background: white !important;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+            cursor: pointer !important;
+            font-family: 'Hind Siliguri', sans-serif !important;
+        }
+        /* Language dropdown menu */
+        .goog-te-menu-frame {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+            border-radius: 8px !important;
+            margin-top: 8px !important;
+            max-height: 500px !important;
+            overflow-y: auto !important;
+        }
+        /* Language options */
+        .goog-te-menu2-item {
+            padding: 8px 16px !important;
+            font-family: 'Hind Siliguri', sans-serif !important;
+        }
+        /* Hover effect */
+        .goog-te-menu2-item:hover {
+            background: #f0fdf4 !important;
+        }
+        /* Selected language */
+        .goog-te-menu2-item-selected {
+            background: #e5f7ed !important;
+        }
+        /* Fix for translated content */
+        .goog-trans-section {
+            display: inline;
+        }
+        /* Hide original Google text */
+        .goog-logo-link {
+            display: none !important;
+        }
+        .goog-te-gadget {
+            color: transparent !important;
+        }
+        .container{
+            background-image: "https://www.bproperty.com/blog/wp-content/uploads/shutterstock_1243903330.jpg";
+        }
+    </style>
+</head>
+<body>
+        <!-- Google Translate Widget - Fixed Position -->
+    <div class="fixed top-4 right-4 z-50">
+        <div id="google_translate_element"></div>
+    </div>
+    <!-- হেডার সেকশন -->
+    <header class="hero-section text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 fade-in">বাংলাদেশের সেতুসমূহ</h1>
+            <p class="text-xl md:text-2xl mb-8 fade-in" style="animation-delay: 0.2s;">যোগাযোগের সেতুবন্ধন, উন্নয়নের ধারা</p>
+            <button onclick="scrollToBridges()" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-full transition-all duration-300 transform hover:scale-105 fade-in" style="animation-delay: 0.4s;">
+                সেতুগুলো দেখুন
+            </button>
+        </div>
+    </header>
+
+    <!-- সেতু সম্পর্কে সাধারণ তথ্য -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">বাংলাদেশের সেতু: একটি সংক্ষিপ্ত পরিচয়</h2>
+                <p class="text-lg text-gray-700 mb-8">
+                    বাংলাদেশ নদীমাতৃক দেশ হওয়ায় সেতু এদেশের যোগাযোগ ব্যবস্থায় অত্যন্ত গুরুত্বপূর্ণ ভূমিকা পালন করে। 
+                    দেশের অর্থনৈতিক উন্নয়ন, বাণিজ্য ও যাতায়াত ব্যবস্থাকে গতিশীল করতে সেতুসমূহের অবদান অপরিসীম। 
+                    পদ্মা সেতু, যমুনা সেতু, মেঘনা সেতুর মতো বৃহৎ প্রকল্পগুলো বাংলাদেশের অবকাঠামো উন্নয়নের মাইলফলক।
+                </p>
+                <div class="stats grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+                    <div class="stat-card bg-green-50 p-6 rounded-lg border border-green-100">
+                        <h3 class="text-4xl font-bold text-green-600 mb-2" id="total-bridges">৫০+</h3>
+                        <p class="text-gray-700">বৃহৎ সেতু</p>
+                    </div>
+                    <div class="stat-card bg-green-50 p-6 rounded-lg border border-green-100">
+                        <h3 class="text-4xl font-bold text-green-600 mb-2" id="longest-bridge">৬.১৫</h3>
+                        <p class="text-gray-700">কিলোমিটার (দীর্ঘতম সেতু)</p>
+                    </div>
+                    <div class="stat-card bg-green-50 p-6 rounded-lg border border-green-100">
+                        <h3 class="text-4xl font-bold text-green-600 mb-2" id="year-range">১৯৮৫-২০২৩</h3>
+                        <p class="text-gray-700">নির্মাণ কাল</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- প্রধান সেতুসমূহ -->
+    <section id="bridges" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">বাংলাদেশের প্রধান সেতুসমূহ</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- পদ্মা সেতু -->
+                <div class="bridge-card bg-white rounded-xl overflow-hidden shadow-md">
+                    <img src="https://assets.telegraphindia.com/abp/2022/Jun/1656508964_9-1.jpg" alt="পদ্মা সেতু" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">পদ্মা সেতু</h3>
+                        <p class="text-gray-600 mb-4">মাওয়া, মুন্সীগঞ্জ - জাজিরা, শরীয়তপুর</p>
+                        <div class="flex justify-between text-sm text-gray-500 mb-4">
+                            <span>দৈর্ঘ্য: ৬.১৫ কিমি</span>
+                            <span>চালু: ২০২২</span>
+                        </div>
+                        <p class="text-gray-700 mb-4">
+                            বাংলাদেশের সবচেয়ে বড় সেতু যা পদ্মা নদীর উপর নির্মিত। এটি দেশের দক্ষিণ-পশ্চিমাঞ্চলের সাথে রাজধানী ঢাকার সরাসরি সংযোগ স্থাপন করেছে।
+                        </p>
+                        <button onclick="showMore('padma')" class="text-green-600 font-semibold hover:text-green-800 transition-colors">
+                            আরও পড়ুন →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- যমুনা সেতু -->
+                <div class="bridge-card bg-white rounded-xl overflow-hidden shadow-md">
+                    <img src="http://photos.wikimapia.org/p/00/00/93/94/03_big.jpg" alt="যমুনা সেতু" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">বঙ্গবন্ধু যমুনা সেতু</h3>
+                        <p class="text-gray-600 mb-4">সিরাজগঞ্জ - টাঙ্গাইল</p>
+                        <div class="flex justify-between text-sm text-gray-500 mb-4">
+                            <span>দৈর্ঘ্য: ৪.৮ কিমি</span>
+                            <span>চালু: ১৯৯৮</span>
+                        </div>
+                        <p class="text-gray-700 mb-4">
+                            বাংলাদেশের দ্বিতীয় দীর্ঘতম সেতু যা যমুনা নদীর উপর নির্মিত। এটি উত্তরবঙ্গের সাথে ঢাকা ও পূর্বাঞ্চলের সংযোগ স্থাপন করেছে।
+                        </p>
+                        <button onclick="showMore('jamuna')" class="text-green-600 font-semibold hover:text-green-800 transition-colors">
+                            আরও পড়ুন →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- মেঘনা সেতু -->
+                <div class="bridge-card bg-white rounded-xl overflow-hidden shadow-md">
+                    <img src="https://www.obayashi.co.jp/works/upload/img/2438_02.jpg" alt="মেঘনা সেতু" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">মেঘনা সেতু</h3>
+                        <p class="text-gray-600 mb-4">দাউদকান্দি - গোমতী</p>
+                        <div class="flex justify-between text-sm text-gray-500 mb-4">
+                            <span>দৈর্ঘ্য: ০.৯ কিমি</span>
+                            <span>চালু: ১৯৯১</span>
+                        </div>
+                        <p class="text-gray-700 mb-4">
+                            মেঘনা নদীর উপর নির্মিত এই সেতু চট্টগ্রাম ও দক্ষিণ-পূর্বাঞ্চলের সাথে ঢাকার সংযোগ সুগম করেছে। এটি বাংলাদেশের গুরুত্বপূর্ণ সেতুগুলোর মধ্যে একটি।
+                        </p>
+                        <button onclick="showMore('meghna')" class="text-green-600 font-semibold hover:text-green-800 transition-colors">
+                            আরও পড়ুন →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- হার্ডিঞ্জ ব্রিজ -->
+                <div class="bridge-card bg-white rounded-xl overflow-hidden shadow-md">
+                    <img src="https://img.freepik.com/premium-photo/drone-view-padma-river-hardinge-bridge-bangladesh_618392-94.jpg" alt="হার্ডিঞ্জ ব্রিজ" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">হার্ডিঞ্জ ব্রিজ</h3>
+                        <p class="text-gray-600 mb-4">পাকশী, পাবনা</p>
+                        <div class="flex justify-between text-sm text-gray-500 mb-4">
+                            <span>দৈর্ঘ্য: ১.৮ কিমি</span>
+                            <span>চালু: ১৯১৫</span>
+                        </div>
+                        <p class="text-gray-700 mb-4">
+                            পদ্মা নদীর উপর নির্মিত এই রেলসেতু ব্রিটিশ আমলে তৈরি। এটি বাংলাদেশের উত্তরাঞ্চলের সাথে দক্ষিণাঞ্চলের রেল যোগাযোগ রক্ষা করছে।
+                        </p>
+                        <button onclick="showMore('hardinge')" class="text-green-600 font-semibold hover:text-green-800 transition-colors">
+                            আরও পড়ুন →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- শাহ আমানত সেতু -->
+                <div class="bridge-card bg-white rounded-xl overflow-hidden shadow-md">
+                    <img src="https://as1.ftcdn.net/v2/jpg/05/42/48/12/1000_F_542481299_ckSmyabIdMSXuG9AgqaOnDCUyyhM8iuN.jpg" alt="শাহ আমানত সেতু" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">শাহ আমানত সেতু</h3>
+                        <p class="text-gray-600 mb-4">চট্টগ্রাম</p>
+                        <div class="flex justify-between text-sm text-gray-500 mb-4">
+                            <span>দৈর্ঘ্য: ১.২ কিমি</span>
+                            <span>চালু: ১৯৩০</span>
+                        </div>
+                        <p class="text-gray-700 mb-4">
+                            কর্ণফুলী নদীর উপর নির্মিত এই সেতু চট্টগ্রাম বন্দর ও শহরের সাথে দেশের অন্যান্য অংশের সংযোগ স্থাপন করেছে। এটি চট্টগ্রামের প্রাণকেন্দ্রে অবস্থিত।
+                        </p>
+                        <button onclick="showMore('amanat')" class="text-green-600 font-semibold hover:text-green-800 transition-colors">
+                            আরও পড়ুন →
+                        </button>
+                    </div>
+                </div>
+
+               
+            </div>
+        </div>
+    </section>
+
+       <!-- ডাটাবেস সংযোগের সুযোগ (Scope for database integration) -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto bg-green-50 rounded-xl p-8 shadow-md border border-green-100">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">সেতু সম্পর্কিত তথ্য যোগ করুন</h2>
+                <p class="text-gray-700 mb-8">
+                    এই সেকশনে ডাটাবেস সংযোগের সুযোগ রাখা হয়েছে। নিচের ফর্মটি ব্যবহার করে আপনি নতুন সেতুর তথ্য যোগ করতে পারেন অথবা বিদ্যমান তথ্য আপডেট করতে পারেন।
+                </p>
+                
+                <form id="bridge-form" class="space-y-4" enctype="multipart/form-data">
+                    <div>
+                        <label for="bridge-name" class="block text-gray-700 font-medium mb-2">সেতুর নাম*</label>
+                        <input type="text" id="bridge-name" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="bridge-location" class="block text-gray-700 font-medium mb-2">অবস্থান*</label>
+                            <input type="text" id="bridge-location" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+                        </div>
+                        <div>
+                            <label for="bridge-length" class="block text-gray-700 font-medium mb-2">দৈর্ঘ্য (কিমি)*</label>
+                            <input type="number" step="0.01" id="bridge-length" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="bridge-year" class="block text-gray-700 font-medium mb-2">চালুর বছর*</label>
+                            <input type="number" id="bridge-year" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+                        </div>
+                        <div>
+                            <label for="bridge-type" class="block text-gray-700 font-medium mb-2">সেতুর ধরন*</label>
+                            <select id="bridge-type" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+                                <option value="">নির্বাচন করুন</option>
+                                <option value="road">সড়ক সেতু</option>
+                                <option value="rail">রেল সেতু</option>
+                                <option value="combined">সড়ক-রেল সেতু</option>
+                                <option value="pedestrian">পদচারী সেতু</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- ফাইল আপলোড সেকশন -->
+                    <div>
+                        <label for="bridge-images" class="block text-gray-700 font-medium mb-2">সেতুর ছবি আপলোড করুন</label>
+                        <div class="flex items-center justify-center w-full">
+                            <label for="bridge-images" class="flex flex-col items-center justify-center w-full h-32 border-2 border-gray-300 border-dashed rounded-lg cursor-pointer bg-gray-50 hover:bg-gray-100">
+                                <div class="flex flex-col items-center justify-center pt-5 pb-6">
+                                    <svg class="w-8 h-8 mb-4 text-gray-500" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 16">
+                                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 13h3a3 3 0 0 0 0-6h-.025A5.56 5.56 0 0 0 16 6.5 5.5 5.5 0 0 0 5.207 5.021C5.137 5.017 5.071 5 5 5a4 4 0 0 0 0 8h2.167M10 15V6m0 0L8 8m2-2 2 2"/>
+                                    </svg>
+                                    <p class="mb-2 text-sm text-gray-500"><span class="font-semibold">ক্লিক করে ফাইল সিলেক্ট করুন</span> অথবা ড্র্যাগ এন্ড ড্রপ করুন</p>
+                                    <p class="text-xs text-gray-500">JPEG, PNG, JPG (ম্যাক্স. 5MB)</p>
+                                </div>
+                                <input id="bridge-images" type="file" class="hidden" accept="image/*" multiple>
+                            </label>
+                        </div>
+                        <div id="file-preview" class="mt-2 grid grid-cols-3 gap-2 hidden">
+                            <!-- Selected files will be previewed here -->
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="bridge-description" class="block text-gray-700 font-medium mb-2">বিবরণ*</label>
+                        <textarea id="bridge-description" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500"></textarea>
+                    </div>
+                    
+                    <div class="flex justify-end space-x-4">
+                        <button type="reset" class="px-6 py-2 bg-gray-200 text-gray-800 rounded-md hover:bg-gray-300 transition-colors">রিসেট</button>
+                        <button type="submit" class="px-6 py-2 bg-green-600 text-white rounded-md hover:bg-green-700 transition-colors">জমা দিন</button>
+                    </div>
+                </form>
+                
+                <div id="form-feedback" class="mt-4 hidden">
+                    <!-- Database feedback will be shown here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- মডাল -->
+    <div id="bridge-modal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50 hidden">
+        <div class="bg-white rounded-xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="p-6">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 id="modal-title" class="text-2xl font-bold text-gray-800"></h3>
+                    <button onclick="closeModal()" class="text-gray-500 hover:text-gray-700">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+                <img id="modal-image" src="" alt="" class="w-full h-64 object-cover rounded-lg mb-4">
+                <div class="grid grid-cols-2 gap-4 mb-4">
+                    <div>
+                        <p class="text-gray-600">অবস্থান:</p>
+                        <p id="modal-location" class="font-medium"></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-600">দৈর্ঘ্য:</p>
+                        <p id="modal-length" class="font-medium"></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-600">চালুর বছর:</p>
+                        <p id="modal-year" class="font-medium"></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-600">ধরন:</p>
+                        <p id="modal-type" class="font-medium"></p>
+                    </div>
+                </div>
+                <p id="modal-description" class="text-gray-700"></p>
+            </div>
+        </div>
+    </div>
+    <!-- ফুটার -->
+<footer style="background-color: #f8f9fa; padding: 20px; text-align: center; border-top: 1px solid #e9ecef; font-family: Arial, sans-serif;">
+    <div style="margin-bottom: 10px;">
+        <span style="font-weight: bold; color: #333;">Connect with me:</span>
+    </div>
+    <div style="display: flex; justify-content: center; gap: 15px;">
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/profile.php?id=100091793178239&sk=about" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" alt="Facebook" style="width: 30px; height: 30px;">
+        </a>
+        
+        <!-- WhatsApp -->
+        <a href="https://wa.me/01963883265" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/220/220236.png" alt="WhatsApp" style="width: 30px; height: 30px;">
+        </a>
+        
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/nasratj35" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" style="width: 30px; height: 30px;">
+        </a>
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/nasrat-jahan-b23b81277" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" style="width: 30px; height: 30px;">
+        </a>
+    </div>
+    <div style="margin-top: 15px; color: #6c757d; font-size: 12px;">
+        &copy; Nasrat Jahan. All rights reserved.
+    </div>
+</footer>
+    <script>
+            // Customize the Google Translate widget after load
+        function customizeGoogleTranslate() {
+            // Change the default text
+            const googleSelect = document.querySelector('.goog-te-menu-value');
+            if (googleSelect) {
+                const currentText = Array.from(googleSelect.childNodes)
+                    .find(node => node.nodeType === Node.TEXT_NODE);
+                if (currentText) {
+                    currentText.textContent = '🌍 ভাষা পরিবর্তন';
+                }
+                
+                // Add custom icon
+                const icon = document.createElement('span');
+                icon.innerHTML = '▼';
+                icon.style.marginLeft = '8px';
+                icon.style.fontSize = '12px';
+                googleSelect.appendChild(icon);
+            }
+            
+            // Position the dropdown correctly
+            const iframe = document.querySelector('.goog-te-menu-frame');
+            if (iframe) {
+                iframe.style.position = 'absolute';
+                iframe.style.top = 'calc(100% + 8px)';
+                iframe.style.right = '0';
+                iframe.style.zIndex = '99999';
+            }
+        }
+
+        // Run on load and periodically to catch Google's DOM changes
+        document.addEventListener('DOMContentLoaded', function() {
+            customizeGoogleTranslate();
+            
+            // Check periodically as Google Translate modifies DOM after load
+            const observer = new MutationObserver(customizeGoogleTranslate);
+            observer.observe(document.body, {
+                childList: true,
+                subtree: true
+            });
+            
+            // Also check every second for the first 5 seconds
+            const interval = setInterval(customizeGoogleTranslate, 1000);
+            setTimeout(() => clearInterval(interval), 5000);
+        });
+                // ফাইল আপলোড প্রিভিউ ফাংশন
+        document.getElementById('bridge-images').addEventListener('change', function(e) {
+            const filePreview = document.getElementById('file-preview');
+            filePreview.innerHTML = '';
+            
+            if (this.files.length > 0) {
+                filePreview.classList.remove('hidden');
+                
+                for (let i = 0; i < this.files.length; i++) {
+                    const file = this.files[i];
+                    
+                    if (file.type.startsWith('image/')) {
+                        const reader = new FileReader();
+                        
+                        reader.onload = function(e) {
+                            const previewDiv = document.createElement('div');
+                            previewDiv.className = 'relative';
+                            
+                            previewDiv.innerHTML = `
+                                <img src="${e.target.result}" class="h-24 w-full object-cover rounded border border-gray-200">
+                                <button type="button" onclick="removeImage(${i})" class="absolute top-1 right-1 bg-red-500 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs">
+                                    ×
+                                </button>
+                                <p class="text-xs text-gray-600 truncate mt-1">${file.name}</p>
+                            `;
+                            
+                            filePreview.appendChild(previewDiv);
+                        };
+                        
+                        reader.readAsDataURL(file);
+                    }
+                }
+            } else {
+                filePreview.classList.add('hidden');
+            }
+        });
+
+        // ইমেজ রিমুভ ফাংশন
+        function removeImage(index) {
+            const input = document.getElementById('bridge-images');
+            const files = Array.from(input.files);
+            files.splice(index, 1);
+            
+            // Create new DataTransfer to update files
+            const dataTransfer = new DataTransfer();
+            files.forEach(file => dataTransfer.items.add(file));
+            input.files = dataTransfer.files;
+            
+            // Trigger change event to update preview
+            const event = new Event('change');
+            input.dispatchEvent(event);
+        }
+
+        // ফর্ম ভ্যালিডেশন
+        document.getElementById('bridge-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validate form
+            const requiredFields = ['bridge-name', 'bridge-location', 'bridge-length', 'bridge-year', 'bridge-type', 'bridge-description'];
+            let isValid = true;
+            
+            requiredFields.forEach(id => {
+                const element = document.getElementById(id);
+                if (!element.value.trim()) {
+                    element.classList.add('border-red-500');
+                    isValid = false;
+                } else {
+                    element.classList.remove('border-red-500');
+                }
+            });
+            
+            if (!isValid) {
+                showFeedback('error', 'দয়া করে সকল প্রয়োজনীয় তথ্য প্রদান করুন');
+                return;
+            }
+            
+            // Form data preparation (for actual submission)
+            const formData = new FormData();
+            formData.append('name', document.getElementById('bridge-name').value);
+            formData.append('location', document.getElementById('bridge-location').value);
+            formData.append('length', document.getElementById('bridge-length').value);
+            formData.append('year', document.getElementById('bridge-year').value);
+            formData.append('type', document.getElementById('bridge-type').value);
+            formData.append('description', document.getElementById('bridge-description').value);
+            
+            // Append all files
+            const files = document.getElementById('bridge-images').files;
+            for (let i = 0; i < files.length; i++) {
+                formData.append('images', files[i]);
+            }
+
+            showFeedback('success', 'সেতুর তথ্য সফলভাবে জমা দেওয়া হয়েছে');
+            this.reset();
+            document.getElementById('file-preview').classList.add('hidden');
+        });
+
+        function showFeedback(type, message) {
+            const feedback = document.getElementById('form-feedback');
+            feedback.classList.remove('hidden');
+            
+            if (type === 'success') {
+                feedback.innerHTML = `
+                    <div class="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded relative" role="alert">
+                        <strong class="font-bold">সফল!</strong>
+                        <span class="block sm:inline">${message}</span>
+                    </div>
+                `;
+            } else {
+                feedback.innerHTML = `
+                    <div class="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded relative" role="alert">
+                        <strong class="font-bold">ত্রুটি!</strong>
+                        <span class="block sm:inline">${message}</span>
+                    </div>
+                `;
+            }
+            
+            setTimeout(() => {
+                feedback.classList.add('hidden');
+            }, 5000);
+        }
+
+        // স্ক্রল ফাংশন
+        function scrollToBridges() {
+            document.getElementById('bridges').scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // মডাল ফাংশন
+        function showMore(bridgeId) {
+            const modal = document.getElementById('bridge-modal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalImage = document.getElementById('modal-image');
+            const modalLocation = document.getElementById('modal-location');
+            const modalLength = document.getElementById('modal-length');
+            const modalYear = document.getElementById('modal-year');
+            const modalType = document.getElementById('modal-type');
+            const modalDescription = document.getElementById('modal-description');
+
+            // ডাটাবেস থেকে তথ্য ফেচ করা যায় এখানে
+            // এই উদাহরণে আমরা হার্ডকোডেড ডাটা ব্যবহার করছি
+            const bridgeData = {
+                'padma': {
+                    title: 'পদ্মা সেতু',
+                    image: 'https://www.kalbela.com/assets/news_photos/2023/09/07/image-21448-1694052486.jpg',
+                    location: 'মাওয়া, মুন্সীগঞ্জ - জাজিরা, শরীয়তপুর',
+                    length: '৬.১৫ কিলোমিটার',
+                    year: '২০২২',
+                    type: 'সড়ক সেতু',
+                    description: 'পদ্মা সেতু বাংলাদেশের সবচেয়ে বড় সেতু যা পদ্মা নদীর উপর নির্মিত। এটি দেশের দক্ষিণ-পশ্চিমাঞ্চলের সাথে রাজধানী ঢাকার সরাসরি সংযোগ স্থাপন করেছে। সেতুটির নির্মাণ কাজ শুরু হয় ২০১৪ সালে এবং এটি ২০২২ সালে যানবাহনের জন্য উন্মুক্ত করা হয়। সেতুটির মোট দৈর্ঘ্য ৬.১৫ কিলোমিটার এবং প্রস্থ ১৮.১০ মিটার। এটি একটি দ্বি-স্তর বিশিষ্ট সেতু যার উপরের স্তরে চার লেনের সড়ক এবং নিচের স্তরে রেললাইন রয়েছে।'
+                },
+                'jamuna': {
+                    title: 'বঙ্গবন্ধু যমুনা সেতু',
+                    image: 'Bangladesh-village.jpg',
+                    location: 'সিরাজগঞ্জ - টাঙ্গাইল',
+                    length: '৪.৮ কিলোমিটার',
+                    year: '১৯৯৮',
+                    type: 'সড়ক-রেল সেতু',
+                    description: 'বঙ্গবন্ধু যমুনা সেতু বাংলাদেশের দ্বিতীয় দীর্ঘতম সেতু যা যমুনা নদীর উপর নির্মিত। এটি উত্তরবঙ্গের সাথে ঢাকা ও পূর্বাঞ্চলের সংযোগ স্থাপন করেছে। সেতুটির নির্মাণ কাজ শুরু হয় ১৯৯৪ সালে এবং এটি ১৯৯৮ সালে উদ্বোধন করা হয়। সেতুটির মোট দৈর্ঘ্য ৪.৮ কিলোমিটার। এটি একটি দ্বি-স্তর বিশিষ্ট সেতু যার উপরের স্তরে চার লেনের সড়ক এবং নিচের স্তরে রেললাইন রয়েছে।'
+                },
+                'meghna': {
+                    title: 'মেঘনা সেতু',
+                    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Meghna_Bridge_01.jpg/800px-Meghna_Bridge_01.jpg',
+                    location: 'দাউদকান্দি - গোমতী',
+                    length: '০.৯ কিলোমিটার',
+                    year: '১৯৯১',
+                    type: 'সড়ক সেতু',
+                    description: 'মেঘনা সেতু মেঘনা নদীর উপর নির্মিত একটি গুরুত্বপূর্ণ সেতু যা চট্টগ্রাম ও দক্ষিণ-পূর্বাঞ্চলের সাথে ঢাকার সংযোগ সুগম করেছে। সেতুটির নির্মাণ কাজ শুরু হয় ১৯৮৭ সালে এবং এটি ১৯৯১ সালে উদ্বোধন করা হয়। সেতুটির মোট দৈর্ঘ্য ০.৯ কিলোমিটার। এটি চট্টগ্রাম বিভাগের সাথে ঢাকার সরাসরি সংযোগ স্থাপন করেছে যা যাতায়াত সময় উল্লেখযোগ্য পরিমাণে কমিয়ে এনেছে।'
+                },
+                'hardinge': {
+                    title: 'হার্ডিঞ্জ ব্রিজ',
+                    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Hardinge_Bridge_-_west_side.jpg/800px-Hardinge_Bridge_-_west_side.jpg',
+                    location: 'পাকশী, পাবনা',
+                    length: '১.৮ কিলোমিটার',
+                    year: '১৯১৫',
+                    type: 'রেল সেতু',
+                    description: 'হার্ডিঞ্জ ব্রিজ পদ্মা নদীর উপর নির্মিত একটি ঐতিহাসিক রেলসেতু যা ব্রিটিশ আমলে তৈরি করা হয়েছিল। এটি বাংলাদেশের উত্তরাঞ্চলের সাথে দক্ষিণাঞ্চলের রেল যোগাযোগ রক্ষা করছে। সেতুটির নির্মাণ কাজ শুরু হয় ১৯১০ সালে এবং এটি ১৯১৫ সালে চালু করা হয়। সেতুটির মোট দৈর্ঘ্য ১.৮ কিলোমিটার। এটি বাংলাদেশ রেলওয়ের একটি গুরুত্বপূর্ণ অংশ এবং দেশের উত্তর ও দক্ষিণাঞ্চলের মধ্যে রেল যোগাযোগের প্রধান মাধ্যম।'
+                },
+                'amanat': {
+                    title: 'শাহ আমানত সেতু',
+                    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Karnaphuli_Bridge_02.jpg/800px-Karnaphuli_Bridge_02.jpg',
+                    location: 'চট্টগ্রাম',
+                    length: '১.২ কিলোমিটার',
+                    year: '১৯৩০',
+                    type: 'সড়ক সেতু',
+                    description: 'শাহ আমানত সেতু কর্ণফুলী নদীর উপর নির্মিত একটি গুরুত্বপূর্ণ সেতু যা চট্টগ্রাম বন্দর ও শহরের সাথে দেশের অন্যান্য অংশের সংযোগ স্থাপন করেছে। এটি চট্টগ্রামের প্রাণকেন্দ্রে অবস্থিত। সেতুটির নির্মাণ কাজ শুরু হয় ১৯২৬ সালে এবং এটি ১৯৩০ সালে উদ্বোধন করা হয়। সেতুটির মোট দৈর্ঘ্য ১.২ কিলোমিটার। এটি চট্টগ্রাম শহরের পূর্ব ও পশ্চিম অংশকে সংযুক্ত করেছে এবং বন্দর নগরীর যানবাহন চলাচলের প্রধান মাধ্যম হিসেবে কাজ করে।'
+                },
+                'china': {
+                    title: 'বাংলাদেশ-চীন মৈত্রী সেতু',
+                    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Bangladesh_China_Friendship_Bridge_01.jpg/800px-Bangladesh_China_Friendship_Bridge_01.jpg',
+                    location: 'ঢাকা',
+                    length: '১.১ কিলোমিটার',
+                    year: '১৯৮৯',
+                    type: 'সড়ক সেতু',
+                    description: 'বাংলাদেশ-চীন মৈত্রী সেতু বুড়িগঙ্গা নদীর উপর নির্মিত একটি গুরুত্বপূর্ণ সেতু যা ঢাকা শহরের দক্ষিণাংশের সাথে উত্তরাংশের সংযোগ স্থাপন করেছে। এটি চীনের সহায়তায় নির্মিত হয়েছিল। সেতুটির নির্মাণ কাজ শুরু হয় ১৯৮৬ সালে এবং এটি ১৯৮৯ সালে উদ্বোধন করা হয়। সেতুটির মোট দৈর্ঘ্য ১.১ কিলোমিটার। এটি ঢাকা শহরের যানজট কমাতে এবং দক্ষিণাঞ্চলের সাথে সংযোগ সুগম করতে গুরুত্বপূর্ণ ভূমিকা পালন করে।'
+                }
+            };
+
+            const data = bridgeData[bridgeId];
+            
+            modalTitle.textContent = data.title;
+            modalImage.src = data.image;
+            modalImage.alt = data.title;
+            modalLocation.textContent = data.location;
+            modalLength.textContent = data.length;
+            modalYear.textContent = data.year;
+            modalType.textContent = data.type;
+            modalDescription.textContent = data.description;
+
+            modal.classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('bridge-modal').classList.add('hidden');
+        }
+
+        // ফর্ম সাবমিশন হ্যান্ডলার
+        document.getElementById('bridge-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // এখানে ডাটাবেসে ডাটা সাবমিট করার কোড যোগ করা যায়
+            const feedback = document.getElementById('form-feedback');
+            feedback.classList.remove('hidden');
+            feedback.innerHTML = `
+                <div class="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded relative" role="alert">
+                    <strong class="font-bold">সফল!</strong>
+                    <span class="block sm:inline">সেতুর তথ্য সফলভাবে জমা দেওয়া হয়েছে।</span>
+                </div>
+            `;
+            
+            // ফর্ম রিসেট
+            this.reset();
+            
+            // ফিডব্যাক ৫ সেকেন্ড পর исчезнет
+            setTimeout(() => {
+                feedback.classList.add('hidden');
+            }, 5000);
+        });
+
+        // অ্যানিমেশন ট্রিগার
+        document.addEventListener('DOMContentLoaded', () => {
+            const elements = document.querySelectorAll('.fade-in');
+            elements.forEach((el, index) => {
+                el.style.animationDelay = `${index * 0.2}s`;
+            });
+        });
+    </script>
+</body>
+</html>

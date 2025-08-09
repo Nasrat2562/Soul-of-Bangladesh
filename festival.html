@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bangladesh Festival Explorer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="festival.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-festival"></i>
+                <span>Bangladesh Festivals</span>
+            </div>
+            <div class="language-switcher">
+                <div id="google_translate_element"></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Explore the Vibrant Festivals of Bangladesh</h2>
+                <p>Discover the rich cultural heritage and colorful celebrations that define Bangladesh's traditions</p>
+                <button class="cta-btn" id="explore-btn">Explore Festivals</button>
+            </div>
+        </section>
+
+        <section class="festival-categories">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Festival Categories</h2>
+                    <p>Various festivals celebrated throughout the year in Bangladesh</p>
+                </div>
+                
+                <div class="category-grid">
+                    <div class="category-card" onclick="scrollToCategory('religious')">
+                        <div class="category-icon">
+                            <i class="fas fa-mosque"></i>
+                        </div>
+                        <h3>Religious Festivals</h3>
+                        <p>Celebrations of spirituality and faith</p>
+                    </div>
+                    
+                    <div class="category-card" onclick="scrollToCategory('cultural')">
+                        <div class="category-icon">
+                            <i class="fas fa-theater-masks"></i>
+                        </div>
+                        <h3>Cultural Festivals</h3>
+                        <p>Celebrations of heritage and arts</p>
+                    </div>
+                    
+                    <div class="category-card" onclick="scrollToCategory('national')">
+                        <div class="category-icon">
+                            <i class="fas fa-flag"></i>
+                        </div>
+                        <h3>National Festivals</h3>
+                        <p>Celebrations of patriotism</p>
+                    </div>
+                    
+                    <div class="category-card" onclick="scrollToCategory('seasonal')">
+                        <div class="category-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Seasonal Festivals</h3>
+                        <p>Celebrations of nature's diversity</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODIFIED SECTION - Added loading indicator -->
+        <section class="featured-festivals" id="featured">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Festivals</h2>
+                    <p>Most popular festivals of Bangladesh</p>
+                </div>
+                
+                <div class="festival-grid" id="festival-container">
+                    <div class="loading-spinner">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <p>Loading festivals...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="upcoming-events">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Upcoming Festivals</h2>
+                    <p>Mark your calendar for these celebrations</p>
+                </div>
+                
+                <div class="events-timeline" id="upcoming-events">
+                    <!-- Events will be loaded by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+    <div class="modal" id="festival-modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div class="modal-body" id="modal-body">
+                <!-- Modal content will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </div>
+<button id="check-reminders-btn">Check My Reminders</button>
+
+       <!-- ফুটার -->
+<footer style="background-color: #f8f9fa; padding: 20px; text-align: center; border-top: 1px solid #e9ecef; font-family: Arial, sans-serif;">
+    <div style="margin-bottom: 10px;">
+        <span style="font-weight: bold; color: #333;">Connect with me:</span>
+    </div>
+    <div style="display: flex; justify-content: center; gap: 15px;">
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/profile.php?id=100091793178239&sk=about" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" alt="Facebook" style="width: 30px; height: 30px;">
+        </a>
+        
+        <!-- WhatsApp -->
+        <a href="https://wa.me/01963883265" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/220/220236.png" alt="WhatsApp" style="width: 30px; height: 30px;">
+        </a>
+        
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/nasratj35" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" style="width: 30px; height: 30px;">
+        </a>
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/nasrat-jahan-b23b81277" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" style="width: 30px; height: 30px;">
+        </a>
+    </div>
+    <div style="margin-top: 15px; color: #6c757d; font-size: 12px;">
+        &copy; Nasrat Jahan. All rights reserved.
+    </div>
+</footer>
+
+    <script src="festival.js"></script>
+</body>
+</html>

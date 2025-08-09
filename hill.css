@@ -1,0 +1,596 @@
+/* hill.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  background: linear-gradient(135deg, #e0f7fa 0%, #a7d8de 100%);
+  color: #3e2723;
+  line-height: 1.6;
+  overflow-x: hidden;
+  min-height: 100vh;
+  padding: 0 20px 40px;
+  transition: background-color 1.5s ease;
+}
+
+header.banner {
+  position: relative;
+  height: 400px;
+  background: url('hill.jpg') no-repeat center center/cover;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(62, 39, 35, 0.55); /* dark transparent overlay for contrast */
+  opacity: 0;
+  animation: fadeInOverlay 2s ease forwards;
+  z-index: 1;
+}
+
+.banner-content {
+  position: relative;
+  text-align: center;
+  z-index: 2;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUpText 2s ease forwards;
+  animation-delay: 0.5s;
+}
+
+.banner-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 12px;
+  text-shadow: 2px 2px 7px rgba(0, 0, 0, 0.7);
+}
+
+.banner-content p {
+  font-size: 1.4rem;
+  font-weight: 300;
+  max-width: 600px;
+  margin: 0 auto;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);
+}
+
+/* Animations */
+@keyframes fadeInOverlay {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUpText {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .banner-content h1 {
+    font-size: 2rem;
+  }
+
+  .banner-content p {
+    font-size: 1rem;
+  }
+
+  header.banner {
+    height: 280px;
+  }
+}
+
+header.banner h1 {
+  font-size: 3.5rem;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+header.banner p {
+  font-size: 1.4rem;
+  font-weight: 300;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.section {
+  max-width: 1100px;
+  margin: 60px auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 20px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  animation: fadeInUp 1.5s ease forwards;
+  opacity: 0;
+  transform: translateY(40px);
+  animation-fill-mode: forwards;
+}
+
+.section:nth-child(even) {
+  flex-direction: row-reverse;
+  background: rgba(244, 224, 214, 0.9);
+}
+
+.section .text {
+  flex: 1;
+  padding: 10px 20px;
+}
+
+.section .text h2 {
+  font-size: 2rem;
+  margin-bottom: 14px;
+  color: #4e342e;
+  border-bottom: 3px solid #8d6e63;
+  padding-bottom: 6px;
+  letter-spacing: 1.2px;
+}
+
+.section .text p {
+  font-size: 1.1rem;
+  color: #5d4037;
+  text-align: justify;
+  line-height: 1.5;
+}
+
+.section .image {
+  flex: 1;
+  text-align: center;
+  overflow: hidden;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(78, 52, 46, 0.4);
+  cursor: pointer;
+  transition: transform 0.5s ease;
+}
+
+.section .image img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  object-fit: cover;
+  filter: drop-shadow(2px 4px 6px rgba(78, 52, 46, 0.6));
+  transition: transform 0.7s ease, filter 0.7s ease;
+}
+
+.section .image:hover {
+  transform: scale(1.05);
+}
+
+.section .image:hover img {
+  transform: scale(1.1);
+  filter: drop-shadow(4px 8px 10px rgba(78, 52, 46, 0.8));
+}
+
+footer {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #4e342e;
+  padding: 25px 0;
+  border-top: 1px solid #d7ccc8;
+  margin-top: 60px;
+  letter-spacing: 0.6px;
+}
+
+/* Animations */
+
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .section {
+    flex-direction: column !important;
+  }
+  
+  .section:nth-child(even) {
+    flex-direction: column !important;
+  }
+  
+  .section .image {
+    width: 100%;
+  }
+  
+  header.banner h1 {
+    font-size: 2.5rem;
+  }
+  
+  header.banner p {
+    font-size: 1rem;
+  }
+}
+/* Add these to your hill.css */
+
+/* Tribe Grid */
+.tribe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.tribe-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.tribe-card:hover {
+    transform: translateY(-10px);
+}
+
+.tribe-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.tribe-card h3 {
+    padding: 1rem 1rem 0;
+    color: #2E7D32;
+}
+
+.tribe-card p {
+    padding: 0 1rem 1rem;
+    color: #555;
+}
+
+/* Craft Gallery */
+.craft-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.craft-gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+}
+
+.craft-gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Interactive Map */
+    .bangladesh-map {
+        position: relative;
+        max-width: 800px;
+        margin: 20px auto;
+        border: 2px solid #2E7D32;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+    
+    .bangladesh-map img {
+        width: 100%;
+        display: block;
+    }
+    
+    .map-point {
+        position: absolute;
+        transform: translate(-50%, -50%);
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+    
+    .marker {
+        width: 20px;
+        height: 20px;
+        background-color: #FF5722;
+        border-radius: 50%;
+        border: 3px solid white;
+        box-shadow: 0 0 0 3px #FF5722;
+        margin: 0 auto;
+    }
+    
+    .location-name {
+        display: inline-block;
+        background-color: rgba(46, 125, 50, 0.9);
+        color: white;
+        padding: 5px 10px;
+        border-radius: 20px;
+        font-weight: bold;
+        margin-top: 10px;
+        white-space: nowrap;
+        transform: translateX(-50%);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+    
+    .map-point:hover .location-name {
+        opacity: 1;
+    }
+    
+    /* Optional animation for markers */
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+        100% { transform: scale(1); }
+    }
+    
+    .marker {
+        animation: pulse 2s infinite;
+    }
+
+
+/* Tourism Spots */
+.tour-spots {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.spot {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.spot img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.spot h3 {
+    padding: 1rem 1rem 0;
+    color: #2E7D32;
+}
+
+.spot p {
+    padding: 0 1rem 1rem;
+    color: #555;
+}
+
+/* Stats */
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.number {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #2E7D32;
+}
+
+.label {
+    font-size: 1rem;
+    color: #555;
+}
+
+.ethnic-areas {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  font-family: 'SolaimanLipi', sans-serif;
+}
+
+.district-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+}
+
+.district-card h3 {
+  margin-top: 0;
+  color: #E63946;
+}
+
+.map-image {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+.map-button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 18px;
+  background-color: #4CAF50;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.map-button:hover {
+  background-color: #388E3C;
+}
+/* Video Gallery Layout - Larger Videos */
+.video-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr)); /* Wider minimum width */
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.video-item {
+    display: flex;
+    flex-direction: column;
+    height: 500px; /* Fixed taller container */
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.video-title {
+    padding: 20px;
+    background: #f8f1e9;
+    height: 25%; /* 125px (1/4 of 500px) */
+}
+
+.video-title h3 {
+    margin: 0 0 8px 0;
+    color: #d35400;
+    font-size: 1.4em;
+}
+
+.video-title p {
+    margin: 0;
+    color: #7f8c8d;
+    font-size: 1em;
+}
+
+.video-player {
+    height: 75%; /* 375px (3/4 of 500px) */
+}
+
+.video-player iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 375px; /* Ensures minimum video height */
+    border: none;
+    display: block;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .video-gallery {
+        grid-template-columns: 1fr;
+    }
+    .video-item {
+        height: 400px; /* Slightly smaller on mobile */
+    }
+}
+/* Review Section Styles */
+.review-section {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+}
+
+.review-section h4 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.review-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.form-group textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.review-form button {
+    padding: 10px 15px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.review-form button:hover {
+    background-color: #2980b9;
+}
+
+.reviews-container {
+    margin-top: 20px;
+}
+
+.review {
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: white;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.review h5 {
+    margin: 0 0 5px 0;
+    color: #2c3e50;
+}
+
+.review h5 span {
+    color: #f39c12;
+}
+
+.review p {
+    margin: 10px 0;
+    color: #34495e;
+}
+
+.review small {
+    color: #7f8c8d;
+    font-size: 0.8em;
+}

@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>বাংলাদেশের শিক্ষার্থীদের জন্য বইয়ের সংগ্রহ</title>
+  <style>
+    
+/* General Styles */
+body {
+  font-family: 'SolaimanLipi', 'Siyam Rupali', Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+body {
+      font-family: 'SolaimanLipi', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f5f5f5;
+    }
+    
+    header {
+      background-color: #2c7d4e;
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    
+    main {
+      padding: 1rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    
+    .category-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+      justify-content: center;
+    }
+    
+    .tab-btn {
+      padding: 0.75rem 1.5rem;
+      background-color: #e0e0e0;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+    
+    .tab-btn:hover {
+      background-color: #d0d0d0;
+    }
+    
+    .tab-btn.active {
+      background-color: #2c7d4e;
+      color: white;
+    }
+    
+    .category-content {
+      display: none;
+    }
+    
+    .category-content.active {
+      display: block;
+    }
+    
+    .books-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    
+    .book-card {
+      background-color: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    
+    .book-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .book-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-bottom: 1px solid #eee;
+    }
+    
+    .book-card h3 {
+      margin: 0.75rem 1rem 0.25rem;
+      font-size: 1.1rem;
+    }
+    
+    .book-card p {
+      margin: 0 1rem 0.75rem;
+      color: #666;
+    }
+    
+    .book-links {
+      display: flex;
+      padding: 0 1rem 1rem;
+      gap: 0.5rem;
+    }
+    
+    .read-btn, .download-btn {
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: bold;
+      flex: 1;
+      text-align: center;
+      transition: background-color 0.3s;
+    }
+    
+    .read-btn {
+      background-color: #e0e0e0;
+      color: #333;
+    }
+    
+    .read-btn:hover {
+      background-color: #d0d0d0;
+    }
+    
+    .download-btn {
+      background-color: #2c7d4e;
+      color: white;
+    }
+    
+    .download-btn:hover {
+      background-color: #236b41;
+    }
+    
+    #additional-resources {
+      margin-top: 3rem;
+    }
+    
+    .resources-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    
+    .resource-card {
+      background-color: white;
+      border-radius: 8px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    
+    .resource-card h3 {
+      margin-top: 0;
+      color: #2c7d4e;
+    }
+    
+    .visit-btn {
+      display: inline-block;
+      padding: 0.5rem 1rem;
+      background-color: #2c7d4e;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      margin-top: 0.5rem;
+      transition: background-color 0.3s;
+    }
+    
+    .visit-btn:hover {
+      background-color: #236b41;
+    }
+    
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+      background-color: #333;
+      color: white;
+    }
+    
+    #google_translate_element {
+      text-align: right;
+      padding: 0.5rem 1rem;
+      background-color: #f0f0f0;
+    }
+    
+    @media (max-width: 600px) {
+      .books-container {
+        grid-template-columns: 1fr;
+      }
+      
+      .category-tabs {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Google Translate Widget -->
+  <div id="google_translate_element"></div>
+
+  <header>
+    <h1>বাংলাদেশের শিক্ষার্থীদের জন্য বইয়ের সংগ্রহ</h1>
+    <p>ক্লাস ১ থেকে ১২ পর্যন্ত সকল পাঠ্যবই ও সহায়ক বই</p>
+  </header>
+
+  <main>
+    <section id="book-categories">
+      <div class="category-tabs">
+        <button class="tab-btn active" onclick="openCategory('primary', this)">প্রাথমিক (১-৫)</button>
+        <button class="tab-btn" onclick="openCategory('junior', this)">নিম্ন মাধ্যমিক (৬-৮)</button>
+        <button class="tab-btn" onclick="openCategory('secondary', this)">মাধ্যমিক (৯-১০)</button>
+        <button class="tab-btn" onclick="openCategory('higher-secondary', this)">উচ্চ মাধ্যমিক (১১-১২)</button>
+      </div>
+
+      <div id="primary" class="category-content active">
+        <h2>প্রাথমিক স্তরের বই (ক্লাস ১-৫)</h2>
+        <div class="books-container">
+          <div class="book-card">
+            <img src="https://tse4.mm.bing.net/th?id=OIP.xoOGIm6To-XbWmwMKp7rngHaEK&pid=Api&P=0&h=180" alt="বাংলা বই">
+            <h3>আমার বাংলা বই</h3>
+            <p>ক্লাস: ১</p>
+           <div class="book-links">
+  <a href="https://drive.google.com/file/d/1bZb5BKigq283H4X6RApyO24lsYqRmR15/view" target="_blank" class="read-btn">পড়ুন</a>
+  <a href="https://drive.google.com/uc?export=download&id=1bZb5BKigq283H4X6RApyO24lsYqRmR15" download="Primary-2023-Bangla-Class-1-(BV)-Com-update.pdf" class="download-btn">ডাউনলোড</a>
+</div>
+          </div>
+
+          <div class="book-card">
+            <img src="https://cdlb.com.bd/wp-content/uploads/2025/01/English-For-Today-Class-One.jpg" alt="ইংরেজি বই">
+            <h3>English for Today</h3>
+            <p>ক্লাস: ১</p>
+            <div class="book-links">
+              <a href="https://drive.google.com/file/d/1D-7tA4aNffHlmQv_cKcDdOZp4uNDXt_F/view" target="_blank" class="read-btn">পড়ুন</a>
+              <a href="https://drive.google.com/uc?export=download&id=1D-7tA4aNffHlmQv_cKcDdOZp4uNDXt_F" download="class1_english.pdf" class="download-btn">ডাউনলোড</a>
+            </div>
+          </div>
+
+          
+          <div class="book-card">
+            <img src="https://ds.rokomari.store/rokomari110/ProductNew20190903/260X372/b87ae7e83_36568.jpg" alt="গণিত বই">
+            <h3>প্রাথমিক গণিত</h3>
+            <p>ক্লাস: ১</p>
+            <div class="book-links">
+              <a href="https://drive.google.com/file/d/1hxSTF8h3KZ2lx9OBAiHNUhlG_Azho3v-/view" target="_blank" class="read-btn">পড়ুন</a>
+              <a href="https://drive.google.com/uc?export=download&id=1hxSTF8h3KZ2lx9OBAiHNUhlG_Azho3v-" download="class1_math.pdf" class="download-btn">ডাউনলোড</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="junior" class="category-content">
+        <h2>নিম্ন মাধ্যমিক স্তরের বই (ক্লাস ৬-৮)</h2>
+        <div class="books-container">
+          <div class="book-card">
+            <img src="https://nctbbooks.com/static/a9865fe5df6fc0e11b23d6b1f7e9db46/c88f8/1pSz6DGIki4KMMaiblxPshBfBY5yCcIkp_0.webp" alt="বাংলা বই">
+            <h3>বাংলা ভাষা ও সাহিত্য</h3>
+            <p>ক্লাস: ৬</p>
+            <div class="book-links">
+              <a href="https://drive.google.com/file/d/1vYAxWX0uAHTxJbgrPP3kiIN6eQ5JkL04/view" target="_blank" class="read-btn">পড়ুন</a>
+              <a href="https://drive.google.com/uc?export=download&id=1vYAxWX0uAHTxJbgrPP3kiIN6eQ5JkL04" download="class6_bangla.pdf" class="download-btn">ডাউনলোড</a>
+            </div>
+          </div>
+
+          <!-- More junior class books... -->
+        </div>
+      </div>
+
+      <div id="secondary" class="category-content">
+        <h2>মাধ্যমিক স্তরের বই (ক্লাস ৯-১০)</h2>
+        <div class="books-container">
+          <div class="book-card">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.7EM_aETgYk-TZXLwwwet_QHaJm?pid=Api&P=0&h=180" alt="বাংলা বই">
+            <h3>বাংলা ভাষা ও সাহিত্য</h3>
+            <p>ক্লাস: ৯</p>
+            <div class="book-links">
+              <a href="https://drive.google.com/file/d/1Oaq2f4GwfLhfcpN7wtHHCELR7ctpfGVq/view" target="_blank" class="read-btn">পড়ুন</a>
+              <a href="https://drive.google.com/uc?export=download&id=1Oaq2f4GwfLhfcpN7wtHHCELR7ctpfGVq" download="class9_bangla.pdf" class="download-btn">ডাউনলোড</a>
+            </div>
+          </div>
+
+          <!-- More secondary class books... -->
+        </div>
+      </div>
+
+      <div id="higher-secondary" class="category-content">
+        <h2>উচ্চ মাধ্যমিক স্তরের বই (ক্লাস ১১-১২)</h2>
+        <div class="books-container">
+          <div class="book-card">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.YVnPwxWMjYvNhSKlrnCPJgHaJ5?pid=Api&P=0&h=180" alt="বাংলা বই">
+            <h3>বাংলা প্রথম পত্র</h3>
+            <p>ক্লাস: ১১</p>
+            <div class="book-links">
+              <a href="https://drive.google.com/file/d/11tNq5F0bfYFf5QexWOWAz3VlpryMlaFD/view" target="_blank" class="read-btn">পড়ুন</a>
+              <a href="https://drive.google.com/uc?export=download&id=1Oaq2f4GwfLhfcpN7wtHHCELR7ctpfGVq" download="class11_bangla.pdf" class="download-btn">ডাউনলোড</a>
+            </div>
+          </div>
+
+          <!-- More higher secondary class books... -->
+        </div>
+      </div>
+    </section>
+
+    <section id="additional-resources">
+      <h2>অতিরিক্ত শিক্ষা সম্পদ</h2>
+      <div class="resources-container">
+        <div class="resource-card">
+          <h3>গুগল ড্রাইভ</h3>
+          <p>বইগুলির ডিজিটাল সংস্করণ</p>
+          <a href="https://drive.google.com" target="_blank" class="visit-btn">ভিজিট করুন</a>
+        </div>
+
+        <div class="resource-card">
+          <h3>মুক্তপাঠ</h3>
+          <p>বাংলাদেশ সরকারের ডিজিটাল লার্নিং প্ল্যাটফর্ম</p>
+          <a href="https://muktopaath.gov.bd" target="_blank" class="visit-btn">ভিজিট করুন</a>
+        </div>
+
+        <div class="resource-card">
+          <h3>বাংলাদেশ ওপেন ইউনিভার্সিটি</h3>
+          <p>মুক্ত ও দূরশিক্ষণ সুবিধা</p>
+          <a href="https://www.bou.edu.bd" target="_blank" class="visit-btn">ভিজিট করুন</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© ২০২৫ বাংলাদেশ ঐতিহ্যবাহী শিক্ষা | সকল বইয়ের স্বত্ব সংশ্লিষ্ট কর্তৃপক্ষের</p>
+  </footer>
+
+  <script>
+    function openCategory(categoryName, element) {
+      // Hide all category contents
+      const contents = document.getElementsByClassName('category-content');
+      for (let i = 0; i < contents.length; i++) {
+        contents[i].classList.remove('active');
+      }
+
+      // Remove active class from all buttons
+      const buttons = document.getElementsByClassName('tab-btn');
+      for (let i = 0; i < buttons.length; i++) {
+        buttons[i].classList.remove('active');
+      }
+
+      // Show the selected category and mark button as active
+      document.getElementById(categoryName).classList.add('active');
+      element.classList.add('active');
+    }
+  </script>
+
+  <!-- Google Translate Script -->
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement(
+        {
+          pageLanguage: 'bn',
+          layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+        },
+        'google_translate_element'
+      );
+    }
+  </script>
+  <script
+    type="text/javascript"
+    src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

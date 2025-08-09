@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Confirm Your Ticket</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f9f9;
+      padding: 20px;
+      margin: 0;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #007f5f;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    select, input[type="text"], input[type="number"], input[type="date"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 30px;
+    }
+
+    .actions button {
+      flex: 1;
+      min-width: 120px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .confirm {
+      background-color: #28a745;
+      color: white;
+    }
+
+    .cancel {
+      background-color: #dc3545;
+      color: white;
+    }
+
+    .print {
+      background-color: #007bff;
+      color: white;
+    }
+
+    .status {
+      margin-top: 20px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .summary {
+      margin-top: 20px;
+      background-color: #eef9f2;
+      padding: 15px;
+      border-left: 5px solid #007f5f;
+      border-radius: 6px;
+    }
+
+    @media (max-width: 500px) {
+      .actions {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" id="ticket-container">
+    <h2>Confirm Your Ticket</h2>
+
+    <label for="name">Your Name:</label>
+    <input type="text" id="name" placeholder="Enter your name" />
+
+    <label for="tour-date">Tour Date:</label>
+    <input type="date" id="tour-date" onchange="checkDate()" />
+
+    <label for="tour-spot">Select Tour Spot:</label>
+    <select id="tour-spot">
+      <option value="">-- Choose Spot --</option>
+      <option value="Main Gate & Garden">Main Gate & Garden</option>
+      <option value="Tomb of Pari Bibi">Tomb of Pari Bibi</option>
+      <option value="Lalbagh Mosque">Lalbagh Mosque</option>
+      <option value="Audience Hall Museum">Audience Hall Museum</option>
+    </select>
+
+    <label for="ticket-count">Number of Tickets:</label>
+    <input type="number" id="ticket-count" min="1" value="1" onchange="calculateTotal()" />
+
+    <label for="payment-method">Payment Method:</label>
+    <select id="payment-method">
+      <option value="">-- Choose Method --</option>
+      <option value="bkash">bKash</option>
+      <option value="nagad">Nagad</option>
+      <option value="rocket">Rocket</option>
+      <option value="tap">Tap</option>
+    </select>
+
+    <label for="transaction-id">Transaction ID:</label>
+    <input type="text" id="transaction-id" placeholder="e.g., TXN12345678" />
+
+    <div class="summary" id="ticket-summary">
+      🎫 Ticket Summary will appear here.
+    </div>
+
+    <div class="actions">
+      <button class="confirm" onclick="confirmTicket()">✅ Confirm</button>
+      <button class="cancel" onclick="cancelTicket()">❌ Cancel</button>
+      <button class="print" onclick="printTicket()">🖨️ Print PDF</button>
+    </div>
+
+    <div class="status" id="status-message"></div>
+  </div>
+
+  <script>
+    const ticketPrice = 200;
+
+    function calculateTotal() {
+      const count = parseInt(document.getElementById("ticket-count").value) || 1;
+      const total = count * ticketPrice;
+      document.getElementById("ticket-summary").textContent = `🎫 ${count} ticket(s) selected. Total Price: ${total} BDT`;
+    }
+
+    function checkDate() {
+      const dateInput = document.getElementById("tour-date");
+      const selectedDate = new Date(dateInput.value);
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+
+      if (selectedDate < today) {
+        document.getElementById("status-message").style.color = "red";
+        document.getElementById("status-message").textContent = "⚠️ You cannot select a past date.";
+        dateInput.value = "";
+      } else {
+        document.getElementById("status-message").textContent = "";
+      }
+    }
+
+    function confirmTicket() {
+      const name = document.getElementById("name").value.trim();
+      const date = document.getElementById("tour-date").value;
+      const spot = document.getElementById("tour-spot").value;
+      const count = parseInt(document.getElementById("ticket-count").value) || 1;
+      const method = document.getElementById("payment-method").value;
+      const txnId = document.getElementById("transaction-id").value.trim();
+      const statusMsg = document.getElementById("status-message");
+
+      if (!name || !date || !spot || !method || !txnId) {
+        statusMsg.style.color = "red";
+        statusMsg.textContent = "⚠️ Please fill out all fields to confirm your ticket.";
+        return;
+      }
+
+      const total = count * ticketPrice;
+      statusMsg.style.color = "green";
+      statusMsg.innerHTML = `
+        🎉 Ticket confirmed!<br>
+        👤 Name: ${name}<br>
+        📅 Date: ${date}<br>
+        📍 Spot: ${spot}<br>
+        🎟️ Tickets: ${count}<br>
+        💳 Payment: ${method.toUpperCase()}<br>
+        🧾 Transaction ID: ${txnId}<br>
+        💰 Total Paid: ${total} BDT
+      `;
+    }
+
+    function cancelTicket() {
+      document.getElementById("name").value = "";
+      document.getElementById("tour-date").value = "";
+      document.getElementById("tour-spot").value = "";
+      document.getElementById("ticket-count").value = "1";
+      document.getElementById("payment-method").value = "";
+      document.getElementById("transaction-id").value = "";
+      document.getElementById("status-message").textContent = "❌ Ticket booking has been cancelled.";
+      document.getElementById("status-message").style.color = "#dc3545";
+      document.getElementById("ticket-summary").textContent = "🎫 Ticket Summary will appear here.";
+    }
+
+     
+
+    // Initialize summary when page loads
+    window.onload = calculateTotal;
+  </script>
+</body>
+</html>
+

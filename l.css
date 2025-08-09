@@ -1,0 +1,185 @@
+body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background: #f9f9f9;
+      color: #333;
+    }
+    #main {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 20px;
+      box-shadow: 0 0 10px #ccc;
+      border-radius: 8px;
+    }
+    h1, h2, h3 {
+      color: #2c3e50;
+      margin-top: 1.5em;
+    }
+    figure {
+      margin: 20px 0;
+      text-align: center;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 10px;
+    }
+    nav {
+      background: #e3e3e3;
+      padding: 10px;
+      margin: 20px 0;
+      border-radius: 5px;
+    }
+    nav ul {
+      list-style-type: disc;
+      margin: 0;
+      padding-left: 20px;
+    }
+    nav a {
+      text-decoration: none;
+      color: #2980b9;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .meta {
+      font-size: 0.9em;
+      color: #555;
+      margin-bottom: 20px;
+    }
+    .meta .auth a {
+      color: #2980b9;
+    }
+    p {
+      text-align: justify;
+    }
+    .bn {
+      font-family: 'Noto Serif Bengali', 'SolaimanLipi', 'Siyam Rupali', serif;
+      color: #555;
+      margin-top: 0.5em;
+      margin-bottom: 1.5em;
+      font-size: 1em;
+      line-height: 1.7;
+    }
+    .ticket-section {
+  padding: 30px;
+  background: #f4f9fd;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.ticket-section h2 {
+  font-size: 28px;
+  color: #1c3b70;
+  margin-bottom: 10px;
+}
+
+.ticket-section p {
+  font-size: 16px;
+  color: #333;
+}
+
+.ticket-section .bn {
+  font-style: italic;
+  color: #007f5f;
+}
+
+.table-container {
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.table-container table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.table-container th, .table-container td {
+  border: 1px solid #ddd;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.table-container th {
+  background-color: #007f5f;
+  color: #fff;
+}
+
+.book-button-container {
+  margin: 25px 0;
+  text-align: center;
+}
+
+.book-button-container button {
+  background-color: #007f5f;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.book-button-container button:hover {
+  background-color: #005f43;
+}
+
+.tour-note {
+  background-color: #fff7e6;
+  padding: 20px;
+  border-left: 6px solid #f4a261;
+  margin-top: 30px;
+  border-radius: 8px;
+}
+
+.tour-note h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.tour-note ul {
+  padding-left: 20px;
+}
+
+.tour-note li {
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #444;
+}
+
+/* Responsive Table on small screens */
+@media (max-width: 600px) {
+  .table-container table, .table-container thead, .table-container tbody, .table-container th, .table-container td, .table-container tr {
+    display: block;
+    width: 100%;
+  }
+
+  .table-container tr {
+    margin-bottom: 15px;
+  }
+
+  .table-container td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+  }
+
+  .table-container td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 15px;
+    text-align: left;
+    font-weight: bold;
+  }
+
+  .table-container thead {
+    display: none;
+  }
+}

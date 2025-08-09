@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বাংলাদেশের সংস্কৃতি - সমৃদ্ধ ঐতিহ্য</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="culture.css">
+</head>
+<body>
+    <!-- নেভিগেশন -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Flag_of_Bangladesh.svg/1200px-Flag_of_Bangladesh.svg.png" alt="বাংলাদেশের পতাকা" class="h-8 mr-2">
+                    <span class="text-xl font-bold text-green-800">বাংলাদেশের সংস্কৃতি</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-800 hover:text-green-700 px-3 py-2">হোম</a>
+                    <a href="#festivals" class="nav-link text-gray-800 hover:text-green-700 px-3 py-2">উৎসব</a>
+                    <a href="#traditions" class="nav-link text-gray-800 hover:text-green-700 px-3 py-2">প্রথা</a>
+                    <a href="#cuisine" class="nav-link text-gray-800 hover:text-green-700 px-3 py-2">খাবার</a>
+                    <a href="#arts" class="nav-link text-gray-800 hover:text-green-700 px-3 py-2">শিল্প</a>
+                    <a href="#contact" class="nav-link text-gray-800 hover:text-green-700 px-3 py-2">যোগাযোগ</a>
+                    <div class="hidden md:block absolute top-4 right-4">
+                          <div id="google_translate_element"></div>
+                     </div>
+                </div>
+                <button class="md:hidden text-gray-800" id="mobile-menu-button">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- মোবাইল মেনু -->
+        <div class="md:hidden hidden bg-white shadow-xl" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 text-gray-800 hover:text-green-700">হোম</a>
+                <a href="#festivals" class="block px-3 py-2 text-gray-800 hover:text-green-700">উৎসব</a>
+                <a href="#traditions" class="block px-3 py-2 text-gray-800 hover:text-green-700">প্রথা</a>
+                <a href="#cuisine" class="block px-3 py-2 text-gray-800 hover:text-green-700">খাবার</a>
+                <a href="#arts" class="block px-3 py-2 text-gray-800 hover:text-green-700">শিল্প</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-800 hover:text-green-700">যোগাযোগ</a>
+                <div class="px-3 py-2">
+                    <div id="google_translate_element_mobile"></div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- হিরো সেকশন -->
+    <section id="home" class="hero-section flex items-center justify-center text-white">
+        <div class="text-center px-4">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 animate__animated animate__fadeInDown">বাংলাদেশের সংস্কৃতি</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto animate__animated animate__fadeIn animate__delay-1s">শতাব্দী জুড়ে প্রসারিত ঐতিহ্য, উৎসব, শিল্প এবং স্বাদের সমৃদ্ধ বুনন</p>
+            <a href="#explore" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300 transform hover:scale-105 animate__animated animate__fadeInUp animate__delay-2s">আরও জানুন</a>
+        </div>
+    </section>
+
+    <!-- পরিচিতি -->
+    <section id="explore" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    <span class="block">বাংলাদেশের সারমর্ম</span>
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-600 mx-auto">
+                    বাংলাদেশ, একটি প্রাণবন্ত সংস্কৃতি এবং সমৃদ্ধ ঐতিহ্যের দেশ, যেখানে ঐতিহ্য আধুনিকতার সাথে নিখুঁতভাবে মিশে যায়।
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="culture-card bg-green-50 rounded-lg overflow-hidden shadow-md p-6">
+                    <div class="text-green-600 mb-4">
+                        <i class="fas fa-landmark text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">ঐতিহাসিক শিকড়</h3>
+                    <p class="text-gray-600">১০০০ খ্রিস্টপূর্বাব্দ থেকে শুরু হওয়া ইতিহাস নিয়ে বাংলাদেশের সংস্কৃতি মৌর্য, গুপ্ত, মুঘল এবং ব্রিটিশ সহ বিভিন্ন সাম্রাজ্য দ্বারা গঠিত হয়েছে।</p>
+                </div>
+                
+                <div class="culture-card bg-yellow-50 rounded-lg overflow-hidden shadow-md p-6">
+                    <div class="text-yellow-600 mb-4">
+                        <i class="fas fa-hands-helping text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">বৈচিত্র্যে ঐক্য</h3>
+                    <p class="text-gray-600">বাঙালি, চাকমা, মারমা, সাঁওতাল এবং আরও অনেক জাতিগোষ্ঠীর আবাসস্থল, সবাই সাংস্কৃতিক মোজাইকে অবদান রাখে।</p>
+                </div>
+                
+                <div class="culture-card bg-red-50 rounded-lg overflow-hidden shadow-md p-6">
+                    <div class="text-red-600 mb-4">
+                        <i class="fas fa-heart text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">উষ্ণ আতিথেয়তা</h3>
+                    <p class="text-gray-600">"অতিথি দেবো ভব" (অতিথি ঈশ্বরের সমান) হিসাবে পরিচিত, বাংলাদেশের মানুষ তাদের উষ্ণ আতিথেয়তা এবং উদার মনোভাবের জন্য বিখ্যাত।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- উৎসব সেকশন -->
+    <section id="festivals" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    <span class="block">প্রাণবন্ত উৎসব</span>
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-600 mx-auto">
+                    বাংলাদেশ তার ধর্মনিরপেক্ষ ও বহুত্ববাদী সমাজকে প্রতিফলিত করে উৎসবগুলি মহা উৎসাহে পালন করে।
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6" id="festival-container">
+                <!-- উৎসবগুলি জাভাস্ক্রিপ্ট দ্বারা ডাটাবেস থেকে লোড করা হবে -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ঐতিহ্য সেকশন -->
+    <section id="traditions" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    <span class="block">সাংস্কৃতিক ঐতিহ্য</span>
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-600 mx-auto">
+                    প্রজন্ম থেকে প্রজন্মান্তরে চলে আসা সময়-সম্মানিত রীতিনীতি।
+                </p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center mb-12">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">বিবাহ অনুষ্ঠান</h3>
+                    <p class="text-gray-600 mb-4">বাংলাদেশী বিবাহ হল বহু-দিনের অনুষ্ঠান যা গায়ে হলুদ, মেহেদী এবং মূল বিবাহ অনুষ্ঠানের মতো রীতিনীতি দিয়ে পূর্ণ।</p>
+                    <p class="text-gray-600">ঐতিহ্যবাহী পোশাকের মধ্যে রয়েছে লাল বেনারসি শাড়িতে সজ্জিত কনে এবং পাঞ্জাবি বা শেরওয়ানি পরা বর।</p>
+                </div>
+                <div class="md:w-1/2 rounded-lg overflow-hidden shadow-xl transform transition duration-500 hover:scale-105">
+                    <img src="https://i.redd.it/ehgh0ddg4l961.jpg" alt="বাংলাদেশী বিবাহ" class="w-full h-auto">
+                </div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row-reverse items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pl-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">লোক সঙ্গীত ও নৃত্য</h3>
+                    <p class="text-gray-600 mb-4">ঐতিহ্যবাহী সঙ্গীতের মধ্যে রয়েছে বাউল, ভাটিয়ালি, ভাওয়াইয়া এবং জারি। ঝুমুর, ছৌ এবং মণিপুরির মতো লোকনৃত্য সাংস্কৃতিক উদযাপনের অবিচ্ছেদ্য অংশ।</p>
+                    <p class="text-gray-600">দোতারা, একতারা, বাঁশি এবং ঢোলের মতো বাদ্যযন্ত্র লোক পরিবেশনার সাধারণভাবে ব্যবহৃত হয়।</p>
+                </div>
+                <div class="md:w-1/2 rounded-lg overflow-hidden shadow-xl transform transition duration-500 hover:scale-105">
+                    <img src="https://i.ytimg.com/vi/R0xyKNvf_Wc/maxresdefault.jpg" alt="বাংলাদেশী লোকনৃত্য" class="w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- খাবার সেকশন -->
+    <section id="cuisine" class="py-16 bg-green-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    <span class="block">বাংলাদেশের স্বাদ</span>
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-600 mx-auto">
+                    বাংলাদেশী রান্নার সমৃদ্ধ এবং বৈচিত্র্যময় স্বাদের মাধ্যমে একটি রন্ধনসম্পর্কীয় যাত্রা।
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="food-container">
+                <!-- খাবার আইটেমগুলি জাভাস্ক্রিপ্ট দ্বারা ডাটাবেস থেকে লোড করা হবে -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Advertisement Section -->
+<section class="py-8 bg-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-6">
+            <h3 class="text-xl font-semibold text-gray-700">বাংলাদেশী রন্ধনশৈলী সম্পর্কে আরও জানুন</h3>
+        </div>
+<div class="bg-white rounded-lg shadow-md overflow-hidden max-w-2xl mx-auto">
+    <a href="ecommerce.html" target="_blank" class="block">
+        <!-- For GIF files, use img tag instead of video -->
+        <img src="spice_ad.gif" alt="বাংলাদেশের মসলা ও রান্নার প্রোডাক্ট" class="w-full h-auto">
+        <div class="p-4 text-center">
+            <p class="text-green-600 font-medium">বাংলাদেশের ঐতিহ্যবাহী রেসিপি শিখুন - এখনই ক্লিক করুন!</p>
+        </div>
+    </a>
+</div>
+    </div>
+</section>
+
+    <!-- শিল্প ও কারুশিল্প সেকশন -->
+    <section id="arts" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    <span class="block">ঐতিহ্যবাহী শিল্প ও কারুশিল্প</span>
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-600 mx-auto">
+                    বাংলাদেশের শিল্প ঐতিহ্য তার সাংস্কৃতিক সমৃদ্ধি এবং কারুশিল্পকে প্রতিফলিত করে।
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="artisan-container">
+                <!-- কারুশিল্প আইটেমগুলি জাভাস্ক্রিপ্ট দ্বারা ডাটাবেস থেকে লোড করা হবে -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ভাষা ও সাহিত্য সেকশন -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    <span class="block">ভাষা ও সাহিত্য</span>
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-600 mx-auto">
+                    শব্দের মাধ্যমে প্রকাশিত বাংলাদেশী সংস্কৃতির আত্মা।
+                </p>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-xl overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/2 p-8 md:p-12">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">বাংলা ভাষা</h3>
+                        <p class="text-gray-600 mb-4">বাংলা (বাংলা) বাংলাদেশের ৯৮% মানুষের মাতৃভাষা এবং সরকারী ভাষা। এটির হাজার বছরেরও বেশি সময়ের সমৃদ্ধ সাহিত্য ঐতিহ্য রয়েছে।</p>
+                        <p class="text-gray-600 mb-6">১৯৫২ সালের ভাষা আন্দোলন, যা আন্তর্জাতিক মাতৃভাষা দিবস (২১শে ফেব্রুয়ারি) এর দিকে নিয়ে যায়, বাংলাদেশের ইতিহাসের একটি নির্ধারিত মুহূর্ত।</p>
+                        <div class="bg-green-100 border-l-4 border-green-500 p-4">
+                            <p class="text-green-700 font-medium">"আমার সোনার বাংলা, আমি তোমায় ভালোবাসি"</p>
+                            <p class="text-gray-600">(রবীন্দ্রনাথ ঠাকুর রচিত জাতীয় সঙ্গীতের প্রথম লাইন)</p>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 bg-green-600 flex items-center justify-center p-8">
+                        <div class="text-white text-center">
+                            <i class="fas fa-book-open text-6xl mb-6 wave"></i>
+                            <h3 class="text-2xl font-bold mb-4">সাহিত্যিক দিকপাল</h3>
+                            <p class="mb-2">রবীন্দ্রনাথ ঠাকুর - নোবেল পুরস্কার বিজয়ী</p>
+                            <p class="mb-2">কাজী নজরুল ইসলাম - জাতীয় কবি</p>
+                            <p class="mb-2">জসীমউদ্দীন - গ্রামীণ জীবনের কবি</p>
+                            <p class="mb-2">বেগম রোকেয়া - নারীবাদী লেখিকা</p>
+                            <p>হুমায়ূন আহমেদ - আধুনিক সাহিত্যিক আইকন</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- পোশাক সেকশন -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    <span class="block">ঐতিহ্যবাহী পোশাক</span>
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-600 mx-auto">
+                    বাংলাদেশী সংস্কৃতিকে আচ্ছাদিত রঙিন বস্ত্র।
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-yellow-50 rounded-lg p-8 shadow-md">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-yellow-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-female text-yellow-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800">মহিলাদের পোশাক</h3>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-yellow-500 mt-1 mr-2"></i>
+                            <span class="text-gray-700"><strong>শাড়ি</strong> - অপরিহার্য বাংলা পোশাক, প্রায়শ মসলিন, জামদানি বা সিল্ক দিয়ে তৈরি</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-yellow-500 mt-1 mr-2"></i>
+                            <span class="text-gray-700"><strong>সালোয়ার কামিজ</strong> - শহরাঞ্চলে বিশেষভাবে আরামদায়ক দৈনন্দিন পোশাক</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-yellow-500 mt-1 mr-2"></i>
+                            <span class="text-gray-700"><strong>জামদানি</strong> - জটিল হাতে বোনা নকশা সহ বিশ্ব-বিখ্যাত সূক্ষ্ম মসলিন কাপড়</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-blue-50 rounded-lg p-8 shadow-md">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-blue-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-male text-blue-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800">পুরুষদের পোশাক</h3>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                            <span class="text-gray-700"><strong>লুঙ্গি</strong> - ঐতিহ্যবাহী মোড়ানো পোশাক, সাধারণত গ্রামীণ এলাকায় পরা হয়</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                            <span class="text-gray-700"><strong>পাঞ্জাবি</strong> - ঐতিহ্যবাহী সূচিকর্মযুক্ত কুর্তা, প্রায়শ পায়জামার সাথে পরা হয়</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                            <span class="text-gray-700"><strong>শেরওয়ানি</strong> - বিবাহের মতো বিশেষ অনুষ্ঠানের জন্য আনুষ্ঠানিক পোশাক</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- স্থাপত্য সেকশন -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    <span class="block">স্থাপত্য ঐতিহ্য</span>
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-600 mx-auto">
+                    প্রাচীন, মধ্যযুগীয় এবং ঔপনিবেশিক প্রভাবের মিশ্রণ।
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <img src="http://ekattorerdarpon24.com/wp-content/uploads/2023/02/Ancient--700x390.jpg" alt="পাহাড়পুর" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">সোমপুর মহাবিহার</h3>
+                        <p class="text-gray-600">হিমালয়ের দক্ষিণে অবস্থিত বৃহত্তম বৌদ্ধ বিহার, ৮ম শতাব্দীতে নির্মিত এবং এখন ইউনেস্কো বিশ্ব ঐতিহ্যবাহী স্থান।</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <img src="https://www.kuhudak.com/wp-content/uploads/2024/04/Lalbagh-Fort-Kuhudak-700x327.jpg" alt="লালবাগ কেল্লা" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">লালবাগ কেল্লা</h3>
+                        <p class="text-gray-600">ঢাকায় অবস্থিত একটি অসম্পূর্ণ ১৭শ শতাব্দীর মুঘল দুর্গ কমপ্লেক্স, যাতে একটি মসজিদ, পারি বিবির সমাধি এবং দীওয়ান-ই-আম রয়েছে।</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <img src="https://i.pinimg.com/736x/d8/7a/e0/d87ae04e009c15aa24bf22f01fb18d9e.jpg" alt="আহসান মঞ্জিল" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">আহসান মঞ্জিল</h3>
+                        <p class="text-gray-600">ঢাকার গোলাপী প্রাসাদ, ঢাকার নবাবের প্রাক্তন সরকারী বাসভবন, যা ইন্দো-সারাসেনিক পুনরুজ্জীবন স্থাপত্য প্রদর্শন করে।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- যোগাযোগ সেকশন -->
+    <section id="contact" class="py-16 bg-green-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold sm:text-4xl">
+                    <span class="block">বাংলাদেশী সংস্কৃতি অনুভব করুন</span>
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl mx-auto">
+                    আরও জানতে বা আপনার অভিজ্ঞতা শেয়ার করতে চান? যোগাযোগ করুন!
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">            
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">সাংস্কৃতিক সংস্থা</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-green-700 p-3 rounded-full mr-4 flex-shrink-0">
+                                <i class="fas fa-landmark text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">বাংলাদেশ শিল্পকলা একাডেমি</h4>
+                                <p class="text-green-200">চারু ও কারু কলার জাতীয় একাডেমি</p>
+                                <p class="text-green-100">সেগুনবাগিচা, ঢাকা ১০০০</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-green-700 p-3 rounded-full mr-4 flex-shrink-0">
+                                <i class="fas fa-book text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">বাংলা একাডেমি</h4>
+                                <p class="text-green-200">জাতীয় ভাষা কর্তৃপক্ষ ও সাহিত্য প্রতিষ্ঠান</p>
+                                <p class="text-green-100">বর্ধমান হাউস, ঢাকা ১০০০</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-green-700 p-3 rounded-full mr-4 flex-shrink-0">
+                                <i class="fas fa-music text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">ছায়ানট</h4>
+                                <p class="text-green-200">বাংলা সঙ্গীত ও শিল্পকলা প্রচারের সাংস্কৃতিক সংগঠন</p>
+                                <p class="text-green-100">২/৮ জামালখান লেন, ঢাকা ১০০০</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10">
+                        <h4 class="font-bold text-lg mb-4">বাংলাদেশী সংস্কৃতি অনুসরণ করুন</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-green-700 hover:bg-green-600 w-10 h-10 rounded-full flex items-center justify-center transition duration-300">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="bg-green-700 hover:bg-green-600 w-10 h-10 rounded-full flex items-center justify-center transition duration-300">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="bg-green-700 hover:bg-green-600 w-10 h-10 rounded-full flex items-center justify-center transition duration-300">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="bg-green-700 hover:bg-green-600 w-10 h-10 rounded-full flex items-center justify-center transition duration-300">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ফুটার -->
+       <!-- ফুটার -->
+<footer style="background-color: #f8f9fa; padding: 20px; text-align: center; border-top: 1px solid #e9ecef; font-family: Arial, sans-serif;">
+    <div style="margin-bottom: 10px;">
+        <span style="font-weight: bold; color: #333;">Connect with me:</span>
+    </div>
+    <div style="display: flex; justify-content: center; gap: 15px;">
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/profile.php?id=100091793178239&sk=about" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" alt="Facebook" style="width: 30px; height: 30px;">
+        </a>
+        
+        <!-- WhatsApp -->
+        <a href="https://wa.me/01963883265" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/220/220236.png" alt="WhatsApp" style="width: 30px; height: 30px;">
+        </a>
+        
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/nasratj35" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" style="width: 30px; height: 30px;">
+        </a>
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/nasrat-jahan-b23b81277" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" style="width: 30px; height: 30px;">
+        </a>
+    </div>
+    <div style="margin-top: 15px; color: #6c757d; font-size: 12px;">
+        &copy; Nasrat Jahan. All rights reserved.
+    </div>
+</footer>
+
+    <div id="google_translate_element" class="hidden md:block absolute right-4 top-4"></div>
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+  new google.translate.TranslateElement({
+    pageLanguage: 'bn',
+    includedLanguages: 'en,hi,fr,es,de,ar,zh-CN,ja',
+    layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+  }, 'google_translate_element');
+
+  new google.translate.TranslateElement({
+    pageLanguage: 'bn',
+    includedLanguages: 'en,hi,fr,es,de,ar,zh-CN,ja',
+    layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+  }, 'google_translate_element_mobile');
+}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+
+<script src="culture.js"></script>
+<script>
+  const form = document.getElementById('cultureForm');
+  const submitBtn = document.getElementById('submitBtn');
+  let originalBtnText = submitBtn.innerHTML;
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = 'Submitting...';
+
+    const formData = new FormData(form);
+    const data = {
+      name: formData.get('name'),
+      email: formData.get('email'),
+      interest: formData.get('interest'),
+      message: formData.get('message')
+    };
+
+    try {
+      // Send to our database
+      const dbResponse = await fetch('http://localhost:3000/submit-culture-form', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      });
+
+      if (!dbResponse.ok) {
+        throw new Error('Database submission failed');
+      }
+
+      // Submit to formsubmit.co
+      form.submit();
+    } catch (error) {
+      console.error('Error:', error);
+      alert('Error submitting form. Please try again.');
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalBtnText;
+    }
+  });
+</script>
+</body>
+</html>
+

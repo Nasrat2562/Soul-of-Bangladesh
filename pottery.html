@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="bn"> 
+    <head> 
+        <meta charset="UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <title>মৃৎশিল্প ও টেরাকোটা - হস্তনির্মিত মাটির পণ্য</title> 
+        <link rel="stylesheet" href="pottery.css"> 
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet"> 
+        <style> 
+        .goog-te-gadget { font-family: 'Hind Siliguri', sans-serif !important; } 
+        .goog-te-gadget-simple { background-color: transparent !important; border: none !important; } 
+        .goog-te-banner-frame.skiptranslate { display: none !important; } body { top: 0px !important; } 
+        </style> 
+        </head> 
+        <body> 
+            <!-- Google Translate Widget --> 
+             <div id="google_translate_element" style="position: absolute; top: 10px; right: 10px; z-index: 1000;"></div>
+ <div class="notification-bar">
+     <p> নিশ্চিন্তে শপিং করুন</p>
+    </div>
+
+<header class="professional-header">
+    <div class="header-container">
+        <div class="logo-container">
+            <div class="logo">
+                <h1 class="notranslate">মৃৎশিল্প ও টেরাকোটা</h1>
+                <p class="notranslate">বাংলাদেশের ঐতিহ্যবাহী মাটির শিল্প</p>
+            </div>
+        </div>
+        
+        <nav class="main-nav">
+            <ul>
+                <li>
+                    <a href="#" class="nav-icon-link" id="wishlist-icon">
+                        <img src="../images/wishlist_icon.png" alt="Wishlist" class="notranslate" width="24">
+                        <span class="wishlist-count notranslate">0</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="nav-icon-link" id="cart-icon">
+                        <img src="../images/cart_icon.png" alt="Cart" class="notranslate" width="24">
+                        <span class="cart-count notranslate">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h2>মৃৎশিল্প ও টেরাকোটার সৌন্দর্য</h2>
+            <p>প্রাচীন ঐতিহ্যের মাটির হস্তশিল্প</p>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <h2 class="section-title">ক্যাটেগরি ব্রাউজ করুন</h2>
+        <div class="category-grid">
+            <div class="category-card" data-category="furniture">
+                <img src="https://image-cdn.hypb.st/https://hypebeast.com/image/2023/05/chris-wolston-the-future-perfect-flower-power-4.jpg?cbr=1&q=90" alt="মাটির আসবাবপত্র">
+                <h3>মাটির আসবাবপত্র</h3>
+            </div>
+            <div class="category-card" data-category="home-decor">
+                <img src="https://i.pinimg.com/originals/54/fd/72/54fd72609425a6472e60664279ce12fc.jpg" alt="ঘর সাজানোর সামগ্রী">
+                <h3>ঘর সাজানোর সামগ্রী</h3>
+            </div>
+            <div class="category-card" data-category="kitchenware">
+                <img src="https://img.freepik.com/free-photo/clay-rustic-kitchenware_101123-590.jpg" alt="রান্নাঘরের সামগ্রী">
+                <h3>রান্নাঘরের সামগ্রী</h3>
+            </div>
+            <div class="category-card" data-category="garden">
+                <img src="https://www.hzxstone.com/uploads/202325974/fiber-clay-garden-planters-pot0ebad330-ac9e-4e08-a396-de34f6272dd2.png" alt="বাগানের সামগ্রী">
+                <h3>বাগানের সামগ্রী</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <div class="section-header">
+            <h2 class="section-title">জনপ্রিয় পণ্য</h2>
+            <div class="category-filter">
+                <button class="filter-btn active" data-category="all">সব</button>
+                <button class="filter-btn" data-category="furniture">আসবাবপত্র</button>
+                <button class="filter-btn" data-category="home-decor">ঘর সাজানো</button>
+                <button class="filter-btn" data-category="kitchenware">রান্নাঘর</button>
+                <button class="filter-btn" data-category="garden">বাগান</button>
+            </div>
+        </div>
+        <div class="product-grid">
+            <!-- Product cards will be added dynamically by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>আপনার অর্ডার সম্পূর্ণ করুন</h2>
+            <form id="orderForm" action="pottery_order.php" method="POST">
+                <input type="hidden" name="cart_items" id="cartItemsInput">
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">পুরো নাম</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">ফোন নম্বর</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="address">সম্পূর্ণ ঠিকানা</label>
+                    <textarea id="address" name="address" rows="4" required></textarea>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="delivery_date">ডেলিভারি তারিখ</label>
+                        <input type="date" id="delivery_date" name="delivery_date" min="" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="payment">পেমেন্ট মেথড</label>
+                        <select id="payment" name="payment" required>
+                            <option value="">পেমেন্ট মেথড নির্বাচন করুন</option>
+                            <option value="cash">ক্যাশ অন ডেলিভারি</option>
+                            <option value="bkash">বিকাশ</option>
+                            <option value="nagad">নগদ</option>
+                            <option value="card">ক্রেডিট/ডেবিট কার্ড</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="special_notes">বিশেষ নির্দেশনা (যদি থাকে)</label>
+                    <textarea id="special_notes" name="special_notes" rows="2"></textarea>
+                </div>
+                
+                <!-- Payment Details Modal -->
+                <div class="payment-modal" id="paymentModal">
+                    <div class="payment-content">
+                        <span class="close-payment">&times;</span>
+                        <h3 id="paymentMethodTitle"></h3>
+                        <div class="form-group">
+                            <label id="paymentNumberLabel"></label>
+                            <input type="text" id="payment_number" name="payment_number" placeholder="01XXXXXXXXX" required>
+                        </div>
+                        <div class="form-group">
+                            <label id="paymentPinLabel"></label>
+                            <input type="password" id="payment_pin" name="payment_pin" placeholder="XXXX" required>
+                        </div>
+
+                        <button type="button" id="confirmPayment" class="submit-order">কনফার্ম করুন</button>
+                    </div>
+                </div>
+                
+                <div class="order-summary">
+                    <h3>অর্ডার সামারি</h3>
+                    <div id="orderItems"></div>
+                    <div class="total">
+                        <span>মোট:</span>
+                        <span id="orderTotal" class="notranslate">০ টাকা</span>
+                    </div>
+                </div>
+                
+                <button type="submit" class="submit-order">অর্ডার কনফার্ম করুন</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Wishlist Modal -->
+    <div class="wishlist-modal" id="wishlistModal">
+        <div class="wishlist-content">
+            <div class="wishlist-header">
+                <h2>আপনার উইশলিস্ট</h2>
+                <span class="close-wishlist">&times;</span>
+            </div>
+            <div class="wishlist-grid" id="wishlistItems">
+                <!-- Wishlist items will be added dynamically -->
+            </div>
+            <div class="empty-wishlist" id="emptyWishlist" style="display: none;">
+                <i class="far fa-heart"></i>
+                <p>আপনার উইশলিস্টে কোন পণ্য নেই</p>
+            </div>
+        </div>
+    </div>
+</main>
+    <!-- ফুটার -->
+<footer style="background-color: #f8f9fa; padding: 20px; text-align: center; border-top: 1px solid #e9ecef; font-family: Arial, sans-serif;">
+    <div style="margin-bottom: 10px;">
+        <span style="font-weight: bold; color: #333;">Connect with me:</span>
+    </div>
+    <div style="display: flex; justify-content: center; gap: 15px;">
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/profile.php?id=100091793178239&sk=about" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" alt="Facebook" style="width: 30px; height: 30px;">
+        </a>
+        
+        <!-- WhatsApp -->
+        <a href="https://wa.me/01963883265" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/220/220236.png" alt="WhatsApp" style="width: 30px; height: 30px;">
+        </a>
+        
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/nasratj35" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" style="width: 30px; height: 30px;">
+        </a>
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/nasrat-jahan-b23b81277" target="_blank" style="text-decoration: none;">
+            <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" style="width: 30px; height: 30px;">
+        </a>
+    </div>
+    <div style="margin-top: 15px; color: #6c757d; font-size: 12px;">
+        &copy; Nasrat Jahan. All rights reserved.
+    </div>
+</footer>
+
+<!-- Google Translate Script -->
+<script type="text/javascript">
+    function googleTranslateElementInit() {
+        new google.translate.TranslateElement({
+            pageLanguage: 'bn',
+            includedLanguages: 'en,hi,ar,ur,fr,es,de,ja,zh-CN,ru,pt',
+            layout: google.translate.TranslateElement.InlineLayout.HORIZONTAL,
+            autoDisplay: false,
+            multilanguagePage: true
+        }, 'google_translate_element');
+    }
+</script>
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<script src="pottery.js"></script>
+</body> 
+</html> 
